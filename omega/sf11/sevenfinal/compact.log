@@ -1,0 +1,390 @@
+open 67 24
+open 69 24
+open 70 24
+open 71 24
+passed=496 out=4 steps=104 support=81 neg=0 timeout=11 reuse=28 cpu=1.22276
+passed=996 out=4 steps=92 support=78 neg=0 timeout=11 reuse=59 cpu=2.1745
+passed=1496 out=4 steps=94 support=78 neg=0 timeout=11 reuse=91 cpu=3.36976
+passed=1996 out=4 steps=101 support=80 neg=0 timeout=21 reuse=147 cpu=4.63156
+open 2482 89
+passed=2495 out=5 steps=104 support=81 neg=0 timeout=27 reuse=251 cpu=5.7958
+open 2717 89
+open 2763 89
+open 2771 89
+open 2772 89
+passed=2991 out=9 steps=116 support=87 neg=0 timeout=47 reuse=258 cpu=7.95935
+open 3028 89
+open 3057 89
+passed=3489 out=11 steps=118 support=88 neg=0 timeout=57 reuse=265 cpu=9.4914
+open 3664 184
+passed=3988 out=12 steps=119 support=90 neg=0 timeout=61 reuse=300 cpu=10.8087
+passed=4488 out=12 steps=118 support=92 neg=0 timeout=64 reuse=303 cpu=12.3222
+passed=4988 out=12 steps=115 support=91 neg=0 timeout=64 reuse=329 cpu=13.3502
+passed=5488 out=12 steps=113 support=90 neg=0 timeout=64 reuse=353 cpu=14.5611
+open 5749 342
+open 5750 342
+open 5755 342
+open 5761 342
+open 5902 342
+passed=5983 out=17 steps=115 support=90 neg=2 timeout=86 reuse=392 cpu=15.9004
+passed=6483 out=17 steps=114 support=89 neg=2 timeout=86 reuse=405 cpu=17.008
+open 6857 400
+open 6898 400
+open 6911 400
+open 6913 400
+open 6938 400
+open 6950 400
+open 6956 400
+open 6967 400
+open 6972 400
+open 6979 400
+passed=6973 out=27 steps=120 support=91 neg=2 timeout=135 reuse=422 cpu=19.2332
+passed=7473 out=27 steps=121 support=91 neg=2 timeout=142 reuse=437 cpu=20.8819
+passed=7973 out=27 steps=121 support=92 neg=2 timeout=144 reuse=452 cpu=22.2714
+passed=8473 out=27 steps=121 support=93 neg=2 timeout=145 reuse=466 cpu=23.7459
+passed=8973 out=27 steps=120 support=93 neg=2 timeout=145 reuse=482 cpu=24.8662
+open 9291 492
+open 9300 492
+open 9302 492
+open 9306 492
+open 9336 492
+open 9345 492
+open 9351 492
+passed=9466 out=34 steps=121 support=93 neg=2 timeout=163 reuse=494 cpu=26.5443
+open 9731 523
+open 9733 523
+open 9734 523
+open 9735 523
+open 9740 523
+open 9741 523
+passed=9960 out=40 steps=122 support=94 neg=2 timeout=180 reuse=521 cpu=28.301
+open 10308 557
+open 10447 574
+passed=10458 out=42 steps=122 support=93 neg=2 timeout=191 reuse=599 cpu=29.4286
+open 10546 577
+open 10547 577
+open 10549 577
+open 10551 577
+open 10582 580
+open 10586 580
+open 10673 580
+open 10677 580
+open 10748 580
+passed=10949 out=51 steps=124 support=94 neg=2 timeout=220 reuse=604 cpu=31.7344
+open 11018 584
+open 11020 584
+open 11021 584
+open 11043 584
+open 11056 584
+open 11057 584
+open 11058 584
+open 11381 626
+open 11386 626
+open 11388 626
+open 11389 626
+open 11394 626
+open 11408 626
+open 11410 626
+passed=11435 out=65 steps=125 support=94 neg=5 timeout=254 reuse=617 cpu=33.4086
+passed=11935 out=65 steps=125 support=94 neg=5 timeout=255 reuse=617 cpu=35.0857
+passed=12435 out=65 steps=125 support=95 neg=5 timeout=255 reuse=621 cpu=36.6476
+open 12685 742
+passed=12934 out=66 steps=126 support=95 neg=5 timeout=257 reuse=628 cpu=38.2606
+open 13007 742
+passed=13433 out=67 steps=125 support=95 neg=5 timeout=259 reuse=635 cpu=39.4329
+passed=13933 out=67 steps=123 support=94 neg=5 timeout=259 reuse=658 cpu=40.119
+open 14496 802
+passed=14432 out=68 steps=122 support=94 neg=5 timeout=263 reuse=675 cpu=41.2373
+open 14508 802
+open 14510 802
+passed=14930 out=70 steps=123 support=94 neg=5 timeout=276 reuse=738 cpu=42.9452
+passed=15430 out=70 steps=122 support=93 neg=5 timeout=279 reuse=783 cpu=44.1147
+open 15866 895
+open 15867 895
+open 15868 895
+open 15869 895
+open 15870 895
+open 15871 895
+open 15872 895
+passed=15923 out=77 steps=121 support=93 neg=5 timeout=293 reuse=819 cpu=45.2378
+open 16267 912
+open 16270 912
+passed=16421 out=79 steps=122 support=93 neg=5 timeout=307 reuse=841 cpu=47.0505
+passed=16921 out=79 steps=122 support=94 neg=5 timeout=309 reuse=844 cpu=48.5491
+open 17155 915
+open 17156 915
+open 17213 915
+open 17226 915
+passed=17417 out=83 steps=124 support=94 neg=5 timeout=346 reuse=855 cpu=50.5575
+passed=17917 out=83 steps=126 support=95 neg=5 timeout=360 reuse=872 cpu=52.4434
+passed=18417 out=83 steps=126 support=95 neg=5 timeout=367 reuse=917 cpu=53.8201
+passed=18917 out=83 steps=127 support=95 neg=5 timeout=381 reuse=918 cpu=56.004
+open 19020 1043
+open 19403 1064
+open 19404 1064
+open 19421 1074
+open 19422 1074
+passed=19412 out=88 steps=129 support=95 neg=5 timeout=411 reuse=927 cpu=57.8743
+open 19520 1074
+open 19521 1074
+open 19522 1074
+open 19525 1074
+open 19526 1074
+open 19537 1074
+open 19538 1074
+open 19539 1074
+open 19582 1074
+open 19588 1074
+open 19590 1074
+open 19592 1074
+open 19645 1074
+open 19673 1074
+open 19674 1074
+open 19676 1074
+open 19684 1074
+open 19685 1074
+open 19687 1074
+open 19695 1074
+open 19696 1074
+open 19710 1074
+open 19711 1074
+open 19714 1074
+open 19722 1074
+open 19723 1074
+open 19764 1074
+open 19768 1074
+open 19778 1074
+open 19781 1074
+open 19785 1074
+open 19786 1074
+passed=19880 out=120 steps=132 support=96 neg=5 timeout=520 reuse=934 cpu=61.1192
+open 20266 1094
+open 20280 1094
+passed=20378 out=122 steps=132 support=95 neg=5 timeout=527 reuse=940 cpu=62.278
+passed=20878 out=122 steps=131 support=95 neg=5 timeout=529 reuse=948 cpu=63.3198
+passed=21378 out=122 steps=130 support=95 neg=5 timeout=529 reuse=987 cpu=64.2613
+open 21701 1168
+open 21707 1168
+open 21708 1168
+passed=21875 out=125 steps=129 support=95 neg=5 timeout=536 reuse=1000 cpu=65.3922
+open 22428 1229
+open 22434 1229
+open 22436 1229
+passed=22372 out=128 steps=130 support=95 neg=5 timeout=550 reuse=1024 cpu=67.2878
+open 22870 1262
+passed=22871 out=129 steps=129 support=94 neg=5 timeout=555 reuse=1112 cpu=67.9731
+passed=23371 out=129 steps=128 support=94 neg=5 timeout=555 reuse=1138 cpu=68.6793
+open 23823 1281
+open 23842 1281
+open 23874 1281
+passed=23868 out=132 steps=128 support=94 neg=5 timeout=582 reuse=1164 cpu=70.3394
+open 24128 1287
+passed=24367 out=133 steps=129 support=94 neg=5 timeout=596 reuse=1173 cpu=72.3685
+open 24879 1308
+open 24887 1308
+open 24888 1308
+open 24908 1312
+passed=24863 out=137 steps=129 support=94 neg=5 timeout=612 reuse=1216 cpu=73.738
+open 25362 1338
+passed=25362 out=138 steps=129 support=94 neg=5 timeout=619 reuse=1230 cpu=75.1137
+passed=25862 out=138 steps=128 support=94 neg=5 timeout=619 reuse=1239 cpu=76.2684
+open 26321 1359
+open 26322 1359
+open 26327 1364
+open 26328 1364
+open 26334 1364
+open 26351 1364
+open 26352 1364
+open 26362 1364
+open 26364 1364
+open 26365 1364
+open 26367 1364
+open 26369 1364
+open 26371 1364
+open 26377 1364
+open 26384 1364
+open 26396 1364
+passed=26346 out=154 steps=130 support=95 neg=5 timeout=666 reuse=1248 cpu=78.6276
+open 26547 1365
+open 26549 1365
+open 26553 1365
+open 26554 1365
+passed=26842 out=158 steps=130 support=95 neg=5 timeout=682 reuse=1275 cpu=80.2338
+passed=27342 out=158 steps=130 support=95 neg=5 timeout=687 reuse=1291 cpu=81.8449
+passed=27842 out=158 steps=130 support=95 neg=5 timeout=693 reuse=1402 cpu=83.2589
+open 28380 1431
+open 28401 1431
+open 28402 1431
+open 28403 1431
+open 28405 1431
+open 28407 1431
+open 28418 1431
+open 28422 1431
+open 28481 1431
+open 28491 1431
+open 28493 1431
+open 28494 1431
+passed=28330 out=170 steps=131 support=95 neg=5 timeout=731 reuse=1454 cpu=85.0724
+open 28503 1431
+open 28543 1431
+open 28552 1431
+open 28553 1431
+open 28595 1431
+open 28620 1431
+open 28687 1431
+open 28697 1431
+passed=28822 out=178 steps=132 support=96 neg=5 timeout=764 reuse=1491 cpu=87.1675
+open 29006 1431
+passed=29321 out=179 steps=132 support=96 neg=5 timeout=768 reuse=1498 cpu=89.0433
+open 29724 1444
+passed=29820 out=180 steps=132 support=96 neg=5 timeout=774 reuse=1512 cpu=90.6048
+passed=30320 out=180 steps=131 support=95 neg=5 timeout=774 reuse=1557 cpu=91.6057
+open 30981 1525
+open 30984 1525
+open 30989 1525
+passed=30817 out=183 steps=131 support=95 neg=5 timeout=789 reuse=1573 cpu=93.6757
+open 31014 1525
+open 31020 1525
+open 31030 1525
+passed=31314 out=186 steps=130 support=95 neg=5 timeout=795 reuse=1593 cpu=94.7399
+open 31823 1610
+open 31844 1610
+open 31845 1610
+open 31846 1610
+open 31847 1610
+open 31848 1610
+open 31849 1610
+open 31850 1610
+open 31851 1610
+passed=31805 out=195 steps=130 support=95 neg=5 timeout=815 reuse=1602 cpu=96.1641
+open 32093 1628
+passed=32304 out=196 steps=130 support=95 neg=5 timeout=825 reuse=1629 cpu=97.8595
+open 32631 1702
+passed=32803 out=197 steps=131 support=95 neg=5 timeout=843 reuse=1642 cpu=100.331
+passed=33303 out=197 steps=130 support=95 neg=5 timeout=843 reuse=1665 cpu=101.406
+open 33595 1767
+open 33597 1767
+open 33598 1767
+open 33632 1767
+open 33709 1767
+passed=33798 out=202 steps=130 support=95 neg=5 timeout=869 reuse=1702 cpu=103.13
+open 34175 1792
+open 34195 1792
+open 34277 1792
+open 34285 1792
+open 34286 1792
+open 34377 1792
+open 34389 1792
+open 34452 1792
+passed=34290 out=210 steps=131 support=95 neg=5 timeout=894 reuse=1747 cpu=105.263
+open 34757 1816
+open 34759 1816
+open 34765 1816
+open 34766 1816
+open 34767 1816
+open 34785 1816
+passed=34784 out=216 steps=131 support=95 neg=5 timeout=923 reuse=1758 cpu=107.679
+passed=35284 out=216 steps=132 support=95 neg=5 timeout=927 reuse=1771 cpu=109.617
+open 35571 1832
+open 35572 1832
+open 35573 1832
+open 35619 1832
+open 35620 1832
+open 35621 1832
+open 35882 1832
+open 35886 1832
+passed=35776 out=224 steps=132 support=95 neg=5 timeout=943 reuse=1819 cpu=111.106
+open 36043 1832
+open 36045 1832
+open 36049 1832
+open 36050 1832
+open 36053 1832
+open 36054 1832
+open 36091 1832
+open 36092 1832
+open 36096 1832
+open 36097 1832
+open 36143 1832
+open 36147 1832
+open 36149 1832
+open 36172 1832
+open 36173 1832
+open 36177 1832
+open 36337 1850
+passed=36259 out=241 steps=132 support=95 neg=5 timeout=995 reuse=1830 cpu=112.841
+passed=36759 out=241 steps=132 support=95 neg=5 timeout=995 reuse=1843 cpu=114.275
+open 37423 1921
+open 37459 1921
+open 37462 1921
+open 37470 1927
+passed=37255 out=245 steps=132 support=95 neg=5 timeout=1009 reuse=1856 cpu=115.736
+open 37682 1942
+open 37841 1969
+open 37860 1969
+open 37865 1969
+passed=37751 out=249 steps=132 support=95 neg=5 timeout=1029 reuse=1874 cpu=117.463
+open 38168 1973
+open 38342 1980
+passed=38249 out=251 steps=132 support=95 neg=5 timeout=1046 reuse=1878 cpu=119.524
+open 38938 2010
+passed=38748 out=252 steps=132 support=95 neg=5 timeout=1049 reuse=1888 cpu=121.125
+passed=39248 out=252 steps=132 support=95 neg=5 timeout=1052 reuse=1933 cpu=122.408
+open 39811 2080
+open 39813 2080
+passed=39746 out=254 steps=131 support=95 neg=5 timeout=1060 reuse=1951 cpu=123.857
+open 40034 2101
+open 40155 2120
+open 40285 2145
+open 40357 2145
+open 40364 2145
+open 40371 2145
+passed=40240 out=260 steps=132 support=95 neg=5 timeout=1086 reuse=1971 cpu=125.562
+open 40756 2154
+passed=40739 out=261 steps=131 support=95 neg=5 timeout=1088 reuse=2015 cpu=126.771
+passed=41239 out=261 steps=130 support=94 neg=5 timeout=1088 reuse=2073 cpu=127.493
+open 41849 2169
+open 41852 2169
+open 41859 2169
+open 41862 2169
+passed=41735 out=265 steps=130 support=94 neg=5 timeout=1101 reuse=2118 cpu=128.529
+open 42341 2181
+passed=42234 out=266 steps=129 support=94 neg=5 timeout=1103 reuse=2126 cpu=130.035
+passed=42734 out=266 steps=129 support=94 neg=5 timeout=1105 reuse=2131 cpu=131.965
+passed=43234 out=266 steps=129 support=94 neg=5 timeout=1108 reuse=2148 cpu=133.47
+open 43691 2220
+passed=43733 out=267 steps=129 support=94 neg=5 timeout=1121 reuse=2171 cpu=135.105
+passed=44233 out=267 steps=129 support=94 neg=5 timeout=1123 reuse=2184 cpu=136.268
+passed=44733 out=267 steps=129 support=94 neg=5 timeout=1141 reuse=2198 cpu=138.706
+passed=45233 out=267 steps=129 support=94 neg=5 timeout=1144 reuse=2216 cpu=140.096
+passed=45733 out=267 steps=129 support=94 neg=5 timeout=1156 reuse=2219 cpu=142.175
+passed=46233 out=267 steps=129 support=94 neg=5 timeout=1157 reuse=2225 cpu=143.803
+open 46858 2313
+open 46913 2313
+open 46941 2328
+passed=46730 out=270 steps=130 support=95 neg=5 timeout=1171 reuse=2232 cpu=145.591
+open 47129 2339
+passed=47229 out=271 steps=129 support=95 neg=5 timeout=1174 reuse=2240 cpu=147.004
+open 47616 2384
+open 47634 2384
+open 47650 2384
+open 47652 2384
+open 47653 2384
+open 47657 2384
+open 47659 2384
+open 47672 2384
+open 47687 2384
+open 47690 2384
+open 47745 2391
+passed=47718 out=282 steps=129 support=95 neg=5 timeout=1198 reuse=2263 cpu=148.439
+open 48039 2433
+open 48041 2433
+open 48255 2445
+passed=48215 out=285 steps=130 support=95 neg=5 timeout=1220 reuse=2278 cpu=150.25
+open 48588 2458
+passed=48714 out=286 steps=130 support=95 neg=5 timeout=1229 reuse=2296 cpu=151.654
+open 49140 2479
+open 49142 2479
+open 49148 2479
+open 49155 2479
+open 49240 2482
+passed=49155 out=291 steps=130 support=95 neg=5 timeout=1243 reuse=2339 cpu=153.015
