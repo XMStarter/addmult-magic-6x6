@@ -1,0 +1,49 @@
+name: Verify the proof of Omega(P) >= 12
+
+# Started by hand from the Actions tab. Re-runs the checks of verify_all.sh:
+# catalogues and lists of orders are rebuilt and compared with the stored files,
+# and every certificate is verified in integer arithmetic. No search is repeated.
+
+on:
+  workflow_dispatch:
+    inputs:
+      check:
+        description: "Name of one check from verify_all.sh, or empty for all 39"
+        required: false
+        default: ""
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install GMP
+        run: sudo apt-get update && sudo apt-get install -y libgmp-dev
+      - name: Show the processor
+        run: |
+          grep -m1 'model name' /proc/cpuinfo
+          nproc
+          for f in avx2 bmi2 avx512f avx512bw avx512vl avx512_vpopcntdq; do
+            if grep -qw "$f" /proc/cpuinfo; then echo "$f yes"; else echo "$f NO"; fi
+          done
+      - name: Require AVX-512
+        run: |
+          for f in avx512f avx512bw avx512vl avx512_vpopcntdq bmi2; do
+            grep -qw "$f" /proc/cpuinfo || { echo "This machine has no $f. Several enumeration programs need it. Start the workflow again to get another machine."; exit 1; }
+          done
+      - name: Run the checks
+        run: |
+          if [ -n "${{ inputs.check }}" ]; then
+            bash verify_all.sh . "$RUNNER_TEMP/verify" one "${{ inputs.check }}"
+            cat "$RUNNER_TEMP/verify/logs/${{ inputs.check }}.rc"
+            grep -q '^0 ' "$RUNNER_TEMP/verify/logs/${{ inputs.check }}.rc"
+          else
+            bash verify_all.sh . "$RUNNER_TEMP/verify" "$(nproc)"
+          fi
+      - name: Upload the logs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: verify-logs
+          path: ${{ runner.temp }}/verify/logs

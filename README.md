@@ -16,7 +16,7 @@ All results below that mention x ≥ 240 become unconditional when combined with
 | **P > 6·10⁹.** Exhaustive search by product for S ≥ 556, x ≥ 240; smaller sums are covered by the search by sum. | [product](product/README.md), [product2](product2/README.md), [product3](product3/README.md), [product4](product4/README.md), [product5](product5/README.md), [product6](product6/README.md) |
 | **ω(P) ≥ 2, and if ω(P) = 2 then P > 10¹⁸ and S > 50 000.** No use of the bound on x. | [twoprime](twoprime/README.md) |
 | **If ω(P) = 3 then S > 1200.** No use of the bound on x. | [threeprime](threeprime/README.md) |
-| **Ω(P) ≥ 12 for every S.** | not in the repository yet, see below |
+| **Ω(P) ≥ 12 for every S.** No use of the bound on x. | [omega](omega/README.md), with [howell](howell/README.md), [heavier](heavier/README.md), [heavy2](heavy2/README.md) |
 
 ### How the results depend on each other
 
@@ -24,9 +24,9 @@ All results below that mention x ≥ 240 become unconditional when combined with
 * The product searches use the sum searches only to cover the sums below their starting sum (544, 547, 550 or 556).
 * For 573 ≤ S ≤ 850 the search by sum discards a pair (S,P) in advance unless P > 6·10⁹, ω(P) ≥ 4 and Ω(P) ≥ 12. Hence the bound S ≥ 851 depends on the product searches, on the two- and three-prime results, and on the proof of Ω(P) ≥ 12.
 
-### Status of Ω(P) ≥ 12
+### The proof of Ω(P) ≥ 12
 
-The proof that Ω(P) ≥ 12 is a long case analysis by the factorisation type of P with machine-checked certificates (about 1 GB of data). It is finished but is not part of this repository yet; it will be added in the folder `omega`. Until then the bound S ≥ 851 is supported by this repository only up to S = 572, and for 573–850 only under the assumption Ω(P) ≥ 12.
+The proof that Ω(P) ≥ 12 is a case analysis with machine-checked certificates (about 800 MB of data). Ω(P) ≤ 10 is excluded by a counting argument and a [theorem on pairwise products](howell/README.md). Ω(P) = 11 is excluded by cases, according to the number of distinct primes of P (from seven to eleven) and to the numbers of prime factors of the cells. In every case the possible arrangements of the prime factors are enumerated completely, and each arrangement is excluded either by divisibility conditions modulo powers of 2 and 3 or, for every order of the primes by size, by an integer certificate showing that the 14 sums cannot be equal. The chain of cases is described in [omega/README.md](omega/README.md).
 
 ## Checking a square
 
@@ -40,6 +40,7 @@ Every folder has a README that states the result precisely, describes the method
 
 * [search/RESULTS.tsv](search/RESULTS.tsv) lists, for every sum 446–850, the log that closes it and its counter line; every line ends with `leaves=0`, meaning that no complete grid was found. The solution outputs (`sol*`) are empty files.
 * A run counts only if it exited normally and printed its final counter line. An empty solution file alone proves nothing.
+* The proof of Ω(P) ≥ 12 has its own runner: `bash verify_all.sh . WORK_DIR 4` copies the four folders of the proof to WORK_DIR and re-runs 39 checks there, four at a time. The checks rebuild the catalogues and the lists of orders, compare them with the stored files and verify every certificate; the searches that found the certificates are not repeated. The same runner can be started on GitHub from the Actions tab (workflow "Verify the proof of Omega(P) >= 12", started by hand).
 * The programs use exact integer arithmetic. The asserts guard the sizes of the bit masks and the absence of overflow; they must stay enabled when rebuilding.
 
 Requirements: Linux, GCC with C++20, Python 3; most solvers need a CPU with AVX-512 (F, VL, VPOPCNTDQ); some checks need GMP. The runs for S = 701–850 also used NVIDIA GPUs, but the same code runs on CPU only.
@@ -53,6 +54,11 @@ By the logs, the search by sum took about 20 CPU core hours for 481–572, about
     product/ … product6/   search by product, P ≤ 6·10⁹
     twoprime/      P with at most two distinct primes
     threeprime/    P with exactly three distinct primes, S ≤ 1200
+    omega/         proof of Ω(P) ≥ 12; omega/sf11 is the case of eleven distinct primes
+    howell/        theorem on pairwise products, used for Ω(P) = 10
+    heavier/       Ω(P) ≥ 11 and the exclusion of a single cell with three or more prime factors
+    heavy2/        exclusion of exactly two cells with three prime factors
+    verify_all.sh  runner for the checks of the proof of Ω(P) ≥ 12
 
 ## What is not here
 
