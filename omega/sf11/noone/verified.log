@@ -1,0 +1,15 @@
+4333 19 68976 654 81
+3333 372 1602039 26403 3415
+33333 259 1778351 16774 3265
+4333
+4333.fin 19 81 Counter({11: 68, 'mixed': 13}) OK
+3333
+3333.fin 372 3415 Counter({11: 2221, 'mixed': 1151, 'shifted': 35, 'more': 5, 'min': 3}) OK
+33333
+33333.fin 259 3265 Counter({'mixed': 2074, 11: 1161, 'shifted': 30}) OK
+Orders 68976 simple 68322 remaining 654 OK
+654 checked 573 solved 238 31 175 106 23 remaining 81 OK
+Orders 1602039 simple 1575636 remaining 26403 OK
+26403 checked 22988 solved 4316 4720 12464 1142 346 remaining 3415 OK
+Orders 1778351 simple 1761577 remaining 16774 OK
+16774 checked 13509 solved 3791 2564 6069 824 261 remaining 3265 OK

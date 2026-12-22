@@ -1,0 +1,101 @@
+Schemes 4693 ternary 1324 binary 1745 direct 1624
+1324 ternary exclusions OK
+1745 binary exclusions OK
+b00
+work/part.last 68 153 Counter({'mixed': 74, 11: 65, 'shifted': 14}) OK
+b01
+work/part.last 68 45 Counter({11: 29, 'mixed': 16}) OK
+b02
+work/part.last 68 393 Counter({'mixed': 243, 11: 150}) OK
+b03
+work/part.last 68 344 Counter({11: 189, 'mixed': 155}) OK
+b04
+work/part.last 68 588 Counter({'mixed': 371, 11: 215, 'shifted': 2}) OK
+b05
+work/part.last 68 138 Counter({'mixed': 69, 11: 57, 'shifted': 11, 'more': 1}) OK
+b06
+work/part.last 68 148 Counter({11: 100, 'mixed': 47, 'shifted': 1}) OK
+b07
+work/part.last 68 41 Counter({11: 39, 'mixed': 2}) OK
+b08
+work/part.last 68 152 Counter({11: 114, 'mixed': 38}) OK
+b09
+work/part.last 68 167 Counter({11: 122, 'mixed': 45}) OK
+b10
+work/part.last 68 416 Counter({11: 250, 'mixed': 130, 'shifted': 35, 'more': 1}) OK
+b11
+work/part.last 68 598 Counter({'mixed': 367, 11: 223, 'shifted': 8}) OK
+b12
+work/part.last 68 225 Counter({'mixed': 150, 11: 75}) OK
+b13
+work/part.last 68 154 Counter({'mixed': 105, 11: 49}) OK
+b14
+work/part.last 68 428 Counter({'mixed': 308, 11: 95, 'shifted': 25}) OK
+b15
+work/part.last 68 216 Counter({'mixed': 142, 11: 73, 'more': 1}) OK
+b16
+work/part.last 67 196 Counter({'mixed': 111, 11: 85}) OK
+b17
+work/part.last 67 340 Counter({11: 261, 'mixed': 79}) OK
+b18
+work/part.last 67 95 Counter({'mixed': 70, 11: 25}) OK
+b19
+work/part.last 67 91 Counter({11: 77, 'mixed': 14}) OK
+b20
+work/part.last 67 117 Counter({11: 79, 'mixed': 37, 'shifted': 1}) OK
+b21
+work/part.last 67 156 Counter({'mixed': 85, 11: 71}) OK
+b22
+work/part.last 67 279 Counter({'mixed': 163, 11: 101, 'shifted': 15}) OK
+b23
+work/part.last 67 110 Counter({11: 89, 'mixed': 21}) OK
+Totals 1624 9333131 49370 5590
+Cross-check 1624 32199137 9333131 OK
+Orders 544648 simple 542450 remaining 2198 OK
+2198 checked 2045 solved 638 222 1118 51 16 remaining 153 OK
+Orders 350647 simple 349823 remaining 824 OK
+824 checked 779 solved 322 166 274 15 2 remaining 45 OK
+Orders 480626 simple 476277 remaining 4349 OK
+4349 checked 3956 solved 1195 337 2170 223 31 remaining 393 OK
+Orders 289946 simple 287557 remaining 2389 OK
+2389 checked 2045 solved 281 65 1333 320 46 remaining 344 OK
+Orders 426441 simple 421804 remaining 4637 OK
+4637 checked 4049 solved 1576 243 1951 217 62 remaining 588 OK
+Orders 354858 simple 353507 remaining 1351 OK
+1351 checked 1213 solved 595 78 511 21 8 remaining 138 OK
+Orders 308308 simple 305444 remaining 2864 OK
+2864 checked 2716 solved 549 383 1729 43 12 remaining 148 OK
+Orders 289617 simple 289095 remaining 522 OK
+522 checked 481 solved 200 36 241 3 1 remaining 41 OK
+Orders 395569 simple 393832 remaining 1737 OK
+1737 checked 1585 solved 319 96 1078 61 31 remaining 152 OK
+Orders 441656 simple 440554 remaining 1102 OK
+1102 checked 935 solved 273 55 529 65 13 remaining 167 OK
+Orders 378878 simple 376732 remaining 2146 OK
+2146 checked 1730 solved 533 205 913 62 17 remaining 416 OK
+Orders 458934 simple 455115 remaining 3819 OK
+3819 checked 3221 solved 964 478 1370 344 65 remaining 598 OK
+Orders 420771 simple 418508 remaining 2263 OK
+2263 checked 2038 solved 898 271 772 73 24 remaining 225 OK
+Orders 495911 simple 494529 remaining 1382 OK
+1382 checked 1228 solved 531 81 573 39 4 remaining 154 OK
+Orders 407175 simple 404470 remaining 2705 OK
+2705 checked 2277 solved 792 314 1096 58 17 remaining 428 OK
+Orders 383985 simple 382370 remaining 1615 OK
+1615 checked 1399 solved 608 194 465 111 21 remaining 216 OK
+Orders 330163 simple 328610 remaining 1553 OK
+1553 checked 1357 solved 466 99 742 38 12 remaining 196 OK
+Orders 391825 simple 389287 remaining 2538 OK
+2538 checked 2198 solved 1023 382 691 62 40 remaining 340 OK
+Orders 372678 simple 371375 remaining 1303 OK
+1303 checked 1208 solved 428 74 466 222 18 remaining 95 OK
+Orders 294879 simple 293502 remaining 1377 OK
+1377 checked 1286 solved 617 166 423 72 8 remaining 91 OK
+Orders 414232 simple 413205 remaining 1027 OK
+1027 checked 910 solved 495 47 297 58 13 remaining 117 OK
+Orders 342127 simple 340282 remaining 1845 OK
+1845 checked 1689 solved 606 278 741 51 13 remaining 156 OK
+Orders 406088 simple 403782 remaining 2306 OK
+2306 checked 2027 solved 576 205 1175 59 12 remaining 279 OK
+Orders 353169 simple 351651 remaining 1518 OK
+1518 checked 1408 solved 476 139 713 50 30 remaining 110 OK

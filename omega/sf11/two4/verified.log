@@ -1,0 +1,8 @@
+4433
+4433.fin 444 648 Counter({11: 633, 'mixed': 15}) OK
+44333
+44333.fin 760 2045 Counter({11: 1871, 'mixed': 171, 'shifted': 3}) OK
+Orders 519976 simple 511406 remaining 8570 OK
+8570 checked 7922 solved 3026 265 3753 731 147 remaining 648 OK
+Orders 1866803 simple 1854014 remaining 12789 OK
+12789 checked 10744 solved 2544 858 5398 1591 353 remaining 2045 OK

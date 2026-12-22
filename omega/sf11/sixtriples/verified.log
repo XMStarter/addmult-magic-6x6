@@ -1,0 +1,332 @@
+Schemes 18265 ternary 4599 binary 7088 direct 6578
+4599 ternary exclusions OK
+7088 binary exclusions OK
+OK 11 37 01 289 A 45 6 24 _ 67 389 01A 5 0A 345 1 2 68 79 8 9A 34 056 7 12 16 78 5A 4 29 03 59 26 0 17 3 48A | masks 19777 certified 18 systems 42 nodes 8228 empty 3705 lemma None LP 786705 sec 72
+OK 11 36 014 27 8 5 9A 24 79 35 6A 018 _ A 58 0 23 469 17 089 3A 4 15 7 26 1 6 89 47 2A 035 57 2 16A 09 3 48 | masks 20973 certified 13 systems 13 nodes 1237 empty 879 lemma None LP 521187 sec 40
+OK 11 37 014 28 9 5 6A _ 2A 56 38 079 14 89A 35 0 12 46 7 01 79 3 456 8A 2 26 8 479 A 1 035 45 6 1A 07 23 89 | masks 21341 certified 7 systems 11 nodes 555 empty 97 lemma [(2, 7, 24575), (3, 2, 4095), (4, 2, 4095), (5, 2, 4095), (6, 2, 4095), (7, 2, 4095), (8, 2, 4095), (9, 2, 4095), (10, 2, 4095), (11, 2, 4095), (12, 2, 4095)] LP 396402 sec 50
+OK 11 7 03 12 89 4 56A 45 18 69 3A 27 0 2A 6 5 014 39 78 09 47A 3 26 58 1 136 9 48 57 0A 2 8 25 07A _ 16 349 | masks 21813 certified 27 systems 98 nodes 11604 empty 5046 lemma None LP 829354 sec 79
+OK 11 36 04 17 28 5 9A 24 89 56A 7 01 3 7A _ 02 35 469 18 09 5A 4 1 378 26 15 267 38 49 A 0 8 13 9 06A 2 457 | masks 21347 certified 21 systems 84 nodes 9851 empty 2669 lemma None LP 708256 sec 80
+OK 11 34 015 27 89 _ 6A 06 28 59 3A 17 4 A 7 6 245 39 018 79 4A 03 1 568 2 125 9 48 67 0A 3 8 36 1A 0 24 579 | masks 19179 certified 19 systems 19 nodes 709 empty 308 lemma None LP 467047 sec 34
+6 two-adic exclusions OK
+b00
+work/part.last 83 0 Counter() OK
+b01
+work/part.last 83 2 Counter({'more': 2}) OK
+b02
+work/part.last 83 0 Counter() OK
+b03
+work/part.last 83 1 Counter({'mixed': 1}) OK
+b04
+work/part.last 83 5 Counter({'shifted': 5}) OK
+b05
+work/part.last 83 0 Counter() OK
+b06
+work/part.last 83 0 Counter() OK
+b07
+work/part.last 83 1 Counter({'shifted': 1}) OK
+b08
+work/part.last 83 3 Counter({'mixed': 3}) OK
+b09
+work/part.last 83 4 Counter({'mixed': 4}) OK
+b10
+work/part.last 83 4 Counter({'shifted': 4}) OK
+b11
+work/part.last 83 0 Counter() OK
+b12
+work/part.last 83 6 Counter({'more': 3, 'mixed': 2, 'shifted': 1}) OK
+b13
+work/part.last 83 6 Counter({'shifted': 5, 'mixed': 1}) OK
+b14
+work/part.last 83 0 Counter() OK
+b15
+work/part.last 83 0 Counter() OK
+b16
+work/part.last 83 13 Counter({'shifted': 11, 'two_adic': 1, 'more': 1}) OK
+b17
+work/part.last 83 10 Counter({'shifted': 9, 'mixed': 1}) OK
+b18
+work/part.last 82 3 Counter({'mixed': 3}) OK
+b19
+work/part.last 82 1 Counter({'mixed': 1}) OK
+b20
+work/part.last 82 3 Counter({'mixed': 3}) OK
+b21
+work/part.last 82 1 Counter({'shifted': 1}) OK
+b22
+work/part.last 82 3 Counter({'shifted': 2, 'mixed': 1}) OK
+b23
+work/part.last 82 4 Counter({'mixed': 2, 'more': 1, 'shifted': 1}) OK
+b24
+work/part.last 82 5 Counter({'mixed': 4, 'shifted': 1}) OK
+b25
+work/part.last 82 2 Counter({'two_adic': 1, 'shifted': 1}) OK
+b26
+work/part.last 82 5 Counter({'mixed': 4, 'shifted': 1}) OK
+b27
+work/part.last 82 2 Counter({'mixed': 2}) OK
+b28
+work/part.last 82 1 Counter({'shifted': 1}) OK
+b29
+work/part.last 82 0 Counter() OK
+b30
+work/part.last 82 7 Counter({'mixed': 4, 'more': 1, 'shifted': 1, 11: 1}) OK
+b31
+work/part.last 82 0 Counter() OK
+b32
+work/part.last 82 1 Counter({'shifted': 1}) OK
+b33
+work/part.last 82 0 Counter() OK
+b34
+work/part.last 82 10 Counter({'shifted': 4, 'mixed': 3, 'more': 3}) OK
+b35
+work/part.last 82 8 Counter({'shifted': 3, 'more': 3, 'mixed': 1, 'min': 1}) OK
+b36
+work/part.last 82 9 Counter({'mixed': 5, 'more': 3, 'shifted': 1}) OK
+b37
+work/part.last 82 4 Counter({'mixed': 3, 11: 1}) OK
+b38
+work/part.last 82 1 Counter({'mixed': 1}) OK
+b39
+work/part.last 82 5 Counter({'mixed': 4, 'more': 1}) OK
+b40
+work/part.last 82 1 Counter({'mixed': 1}) OK
+b41
+work/part.last 82 11 Counter({'mixed': 5, 'shifted': 3, 'more': 3}) OK
+b42
+work/part.last 82 4 Counter({'mixed': 2, 'more': 2}) OK
+b43
+work/part.last 82 6 Counter({'more': 3, 'shifted': 2, 'two_adic': 1}) OK
+b44
+work/part.last 82 0 Counter() OK
+b45
+work/part.last 82 4 Counter({'more': 4}) OK
+b46
+work/part.last 82 2 Counter({'mixed': 1, 'shifted': 1}) OK
+b47
+work/part.last 82 2 Counter({'mixed': 2}) OK
+b48
+work/part.last 82 0 Counter() OK
+b49
+work/part.last 82 1 Counter({'min': 1}) OK
+b50
+work/part.last 82 3 Counter({'mixed': 3}) OK
+b51
+work/part.last 82 4 Counter({'mixed': 2, 'shifted': 2}) OK
+b52
+work/part.last 82 1 Counter({'mixed': 1}) OK
+b53
+work/part.last 82 0 Counter() OK
+b54
+work/part.last 82 0 Counter() OK
+b55
+work/part.last 82 6 Counter({'shifted': 4, 'mixed': 2}) OK
+b56
+work/part.last 82 5 Counter({'shifted': 4, 'mixed': 1}) OK
+b57
+work/part.last 82 27 Counter({'more': 12, 'shifted': 8, 'mixed': 6, 'two_adic': 1}) OK
+b58
+work/part.last 82 5 Counter({'shifted': 3, 'mixed': 2}) OK
+b59
+work/part.last 82 0 Counter() OK
+b60
+work/part.last 82 4 Counter({'more': 4}) OK
+b61
+work/part.last 82 15 Counter({'shifted': 9, 'mixed': 5, 11: 1}) OK
+b62
+work/part.last 82 1 Counter({'mixed': 1}) OK
+b63
+work/part.last 82 0 Counter() OK
+b64
+work/part.last 82 7 Counter({'shifted': 4, 'mixed': 2, 'two_adic': 1}) OK
+b65
+work/part.last 82 1 Counter({'shifted': 1}) OK
+b66
+work/part.last 82 0 Counter() OK
+b67
+work/part.last 82 1 Counter({'mixed': 1}) OK
+b68
+work/part.last 82 24 Counter({'mixed': 14, 'shifted': 10}) OK
+b69
+work/part.last 82 0 Counter() OK
+b70
+work/part.last 82 2 Counter({'shifted': 1, 'more': 1}) OK
+b71
+work/part.last 82 4 Counter({'shifted': 3, 'mixed': 1}) OK
+b72
+work/part.last 82 4 Counter({'mixed': 4}) OK
+b73
+work/part.last 82 2 Counter({'mixed': 2}) OK
+b74
+work/part.last 82 5 Counter({'mixed': 4, 'shifted': 1}) OK
+b75
+work/part.last 82 0 Counter() OK
+b76
+work/part.last 82 0 Counter() OK
+b77
+work/part.last 82 13 Counter({'mixed': 8, 'more': 3, 'shifted': 2}) OK
+b78
+work/part.last 82 8 Counter({'more': 5, 'mixed': 2, 'two_adic': 1}) OK
+b79
+work/part.last 82 3 Counter({'shifted': 2, 'more': 1}) OK
+Totals 6578 39386075 234420 306
+Cross-check 6578 132072834 39386075 OK
+Front 552607 verified 548983 remaining 3624 OK
+3624 checked 3624 solved 1135 337 269 0 0 1497 386 remaining 0 OK
+Front 578065 verified 571945 remaining 6120 OK
+6120 checked 6118 solved 301 1045 1247 0 0 2284 1241 remaining 2 OK
+Front 478207 verified 476420 remaining 1787 OK
+1787 checked 1787 solved 183 234 253 0 0 771 346 remaining 0 OK
+Front 472415 verified 467733 remaining 4682 OK
+4682 checked 4681 solved 372 846 809 0 0 2035 619 remaining 1 OK
+Front 533769 verified 532170 remaining 1599 OK
+1599 checked 1594 solved 83 560 150 0 0 518 283 remaining 5 OK
+Front 469492 verified 468212 remaining 1280 OK
+1280 checked 1280 solved 67 221 196 0 0 419 377 remaining 0 OK
+Front 419578 verified 416960 remaining 2618 OK
+2618 checked 2618 solved 255 506 436 0 0 1119 302 remaining 0 OK
+Front 499266 verified 497308 remaining 1958 OK
+1958 checked 1957 solved 296 154 306 0 0 898 303 remaining 1 OK
+Front 446656 verified 444764 remaining 1892 OK
+1892 checked 1889 solved 184 79 273 0 0 1071 282 remaining 3 OK
+Front 603448 verified 599437 remaining 4011 OK
+4011 checked 4007 solved 473 1384 376 0 0 1246 528 remaining 4 OK
+Front 487263 verified 484588 remaining 2675 OK
+2675 checked 2671 solved 339 153 450 0 0 1266 463 remaining 4 OK
+Front 460737 verified 459198 remaining 1539 OK
+1539 checked 1539 solved 140 198 222 0 0 579 400 remaining 0 OK
+Front 497128 verified 493434 remaining 3694 OK
+3694 checked 3688 solved 308 687 605 0 0 1661 427 remaining 6 OK
+Front 462832 verified 459150 remaining 3682 OK
+3682 checked 3676 solved 214 398 790 0 0 1422 852 remaining 6 OK
+Front 389841 verified 388875 remaining 966 OK
+966 checked 966 solved 43 178 178 0 0 469 98 remaining 0 OK
+Front 461653 verified 457786 remaining 3867 OK
+3867 checked 3867 solved 847 310 579 0 0 1624 507 remaining 0 OK
+Front 506294 verified 503448 remaining 2846 OK
+2846 checked 2833 solved 463 334 413 0 0 1111 512 remaining 13 OK
+Front 488900 verified 485627 remaining 3273 OK
+3273 checked 3263 solved 517 506 473 0 0 1166 601 remaining 10 OK
+Front 548341 verified 542781 remaining 5560 OK
+5560 checked 5557 solved 483 457 1195 0 0 2376 1046 remaining 3 OK
+Front 486654 verified 482643 remaining 4011 OK
+4011 checked 4010 solved 459 776 569 0 0 1419 787 remaining 1 OK
+Front 574702 verified 566078 remaining 8624 OK
+8624 checked 8621 solved 1382 1490 1378 0 0 2779 1592 remaining 3 OK
+Front 440276 verified 437417 remaining 2859 OK
+2859 checked 2858 solved 224 357 395 0 0 1347 535 remaining 1 OK
+Front 485023 verified 481759 remaining 3264 OK
+3264 checked 3261 solved 415 416 404 0 0 1742 284 remaining 3 OK
+Front 504679 verified 500048 remaining 4631 OK
+4631 checked 4627 solved 1187 621 768 0 0 1350 701 remaining 4 OK
+Front 471646 verified 469611 remaining 2035 OK
+2035 checked 2030 solved 323 481 167 0 0 652 407 remaining 5 OK
+Front 562632 verified 558769 remaining 3863 OK
+3863 checked 3861 solved 269 525 531 0 0 1942 594 remaining 2 OK
+Front 589177 verified 584824 remaining 4353 OK
+4353 checked 4348 solved 375 500 1005 0 0 1978 490 remaining 5 OK
+Front 456390 verified 454806 remaining 1584 OK
+1584 checked 1582 solved 270 260 151 0 0 741 160 remaining 2 OK
+Front 508510 verified 506160 remaining 2350 OK
+2350 checked 2349 solved 403 531 166 0 0 1086 163 remaining 1 OK
+Front 446888 verified 444562 remaining 2326 OK
+2326 checked 2326 solved 192 343 326 0 0 1210 255 remaining 0 OK
+Front 439009 verified 437247 remaining 1762 OK
+1762 checked 1755 solved 278 332 179 0 0 585 381 remaining 7 OK
+Front 425336 verified 423464 remaining 1872 OK
+1872 checked 1872 solved 183 346 347 0 0 698 298 remaining 0 OK
+Front 467663 verified 464838 remaining 2825 OK
+2825 checked 2824 solved 190 492 380 0 0 1038 724 remaining 1 OK
+Front 425014 verified 423969 remaining 1045 OK
+1045 checked 1045 solved 86 112 208 0 0 475 164 remaining 0 OK
+Front 528496 verified 525470 remaining 3026 OK
+3026 checked 3016 solved 142 481 381 0 0 1213 799 remaining 10 OK
+Front 421847 verified 418234 remaining 3613 OK
+3613 checked 3605 solved 372 341 497 0 0 1661 734 remaining 8 OK
+Front 467887 verified 466360 remaining 1527 OK
+1527 checked 1518 solved 305 133 229 0 0 522 329 remaining 9 OK
+Front 394396 verified 392461 remaining 1935 OK
+1935 checked 1931 solved 138 734 213 0 0 511 335 remaining 4 OK
+Front 507990 verified 504431 remaining 3559 OK
+3559 checked 3558 solved 941 577 465 0 0 1107 468 remaining 1 OK
+Front 435450 verified 432637 remaining 2813 OK
+2813 checked 2808 solved 527 420 252 0 0 1068 541 remaining 5 OK
+Front 511138 verified 507355 remaining 3783 OK
+3783 checked 3782 solved 1031 364 361 0 0 1382 644 remaining 1 OK
+Front 581979 verified 579039 remaining 2940 OK
+2940 checked 2929 solved 231 967 572 0 0 647 512 remaining 11 OK
+Front 537237 verified 532525 remaining 4712 OK
+4712 checked 4708 solved 792 617 699 0 0 1694 906 remaining 4 OK
+Front 589876 verified 585749 remaining 4127 OK
+4127 checked 4121 solved 750 494 689 0 0 1485 703 remaining 6 OK
+Front 531226 verified 528388 remaining 2838 OK
+2838 checked 2838 solved 203 339 456 0 0 1328 512 remaining 0 OK
+Front 531604 verified 529040 remaining 2564 OK
+2564 checked 2560 solved 466 283 385 0 0 1181 245 remaining 4 OK
+Front 517579 verified 513596 remaining 3983 OK
+3983 checked 3981 solved 632 390 758 0 0 1538 663 remaining 2 OK
+Front 485525 verified 482409 remaining 3116 OK
+3116 checked 3114 solved 168 433 592 0 0 1329 592 remaining 2 OK
+Front 469787 verified 468807 remaining 980 OK
+980 checked 980 solved 103 122 221 0 0 415 119 remaining 0 OK
+Front 444410 verified 443224 remaining 1186 OK
+1186 checked 1185 solved 118 316 142 0 0 445 164 remaining 1 OK
+Front 450258 verified 448946 remaining 1312 OK
+1312 checked 1309 solved 136 367 69 0 0 472 265 remaining 3 OK
+Front 425746 verified 419802 remaining 5944 OK
+5944 checked 5940 solved 914 1097 1046 0 0 1991 892 remaining 4 OK
+Front 502058 verified 499015 remaining 3043 OK
+3043 checked 3042 solved 587 549 469 0 0 1023 414 remaining 1 OK
+Front 528126 verified 524656 remaining 3470 OK
+3470 checked 3470 solved 261 804 584 0 0 1246 575 remaining 0 OK
+Front 499925 verified 498051 remaining 1874 OK
+1874 checked 1874 solved 312 299 264 0 0 694 305 remaining 0 OK
+Front 558952 verified 555680 remaining 3272 OK
+3272 checked 3266 solved 347 1075 274 0 0 940 630 remaining 6 OK
+Front 533707 verified 531167 remaining 2540 OK
+2540 checked 2535 solved 220 262 441 0 0 1221 391 remaining 5 OK
+Front 514643 verified 510762 remaining 3881 OK
+3881 checked 3854 solved 431 535 472 0 0 1354 1062 remaining 27 OK
+Front 572913 verified 570514 remaining 2399 OK
+2399 checked 2394 solved 278 507 330 0 0 789 490 remaining 5 OK
+Front 521344 verified 517926 remaining 3418 OK
+3418 checked 3418 solved 131 725 359 0 0 1501 702 remaining 0 OK
+Front 487472 verified 484159 remaining 3313 OK
+3313 checked 3309 solved 418 574 422 0 0 1334 561 remaining 4 OK
+Front 443693 verified 441770 remaining 1923 OK
+1923 checked 1908 solved 185 518 196 0 0 560 449 remaining 15 OK
+Front 421209 verified 417892 remaining 3317 OK
+3317 checked 3316 solved 225 910 553 0 0 1185 443 remaining 1 OK
+Front 395921 verified 393612 remaining 2309 OK
+2309 checked 2309 solved 335 189 352 0 0 984 449 remaining 0 OK
+Front 516567 verified 513068 remaining 3499 OK
+3499 checked 3492 solved 159 327 499 0 0 1614 893 remaining 7 OK
+Front 524648 verified 521716 remaining 2932 OK
+2932 checked 2931 solved 237 427 490 0 0 1505 272 remaining 1 OK
+Front 488205 verified 486340 remaining 1865 OK
+1865 checked 1865 solved 122 237 216 0 0 821 469 remaining 0 OK
+Front 462107 verified 460461 remaining 1646 OK
+1646 checked 1645 solved 121 454 178 0 0 663 229 remaining 1 OK
+Front 509794 verified 507610 remaining 2184 OK
+2184 checked 2160 solved 144 410 282 0 0 861 463 remaining 24 OK
+Front 464270 verified 462407 remaining 1863 OK
+1863 checked 1863 solved 93 215 227 0 0 793 535 remaining 0 OK
+Front 459363 verified 456398 remaining 2965 OK
+2965 checked 2963 solved 299 519 349 0 0 1395 401 remaining 2 OK
+Front 447785 verified 446247 remaining 1538 OK
+1538 checked 1534 solved 130 229 344 0 0 666 165 remaining 4 OK
+Front 525791 verified 524347 remaining 1444 OK
+1444 checked 1440 solved 136 288 141 0 0 574 301 remaining 4 OK
+Front 562961 verified 560469 remaining 2492 OK
+2492 checked 2490 solved 233 313 357 0 0 1191 396 remaining 2 OK
+Front 538963 verified 536364 remaining 2599 OK
+2599 checked 2594 solved 438 455 349 0 0 1112 240 remaining 5 OK
+Front 460211 verified 458685 remaining 1526 OK
+1526 checked 1526 solved 238 153 97 0 0 683 355 remaining 0 OK
+Front 489925 verified 486157 remaining 3768 OK
+3768 checked 3768 solved 365 810 602 0 0 1321 670 remaining 0 OK
+Front 514239 verified 510903 remaining 3336 OK
+3336 checked 3323 solved 442 926 436 0 0 1042 477 remaining 13 OK
+Front 421982 verified 419484 remaining 2498 OK
+2498 checked 2490 solved 211 508 252 0 0 1079 440 remaining 8 OK
+Front 546779 verified 542308 remaining 4471 OK
+4471 checked 4468 solved 542 911 747 0 0 1636 632 remaining 3 OK

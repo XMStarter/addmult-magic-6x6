@@ -1,0 +1,98 @@
+b00
+work/part.last 115 159 Counter({11: 152, 'mixed': 7}) OK
+b01
+work/part.last 115 116 Counter({11: 114, 'mixed': 2}) OK
+b02
+work/part.last 115 70 Counter({11: 64, 'mixed': 6}) OK
+b03
+work/part.last 114 134 Counter({11: 133, 'shifted': 1}) OK
+b04
+work/part.last 114 195 Counter({11: 186, 'mixed': 9}) OK
+b05
+work/part.last 114 122 Counter({11: 121, 'mixed': 1}) OK
+b06
+work/part.last 114 168 Counter({11: 163, 'mixed': 5}) OK
+b07
+work/part.last 114 307 Counter({11: 302, 'mixed': 5}) OK
+b08
+work/part.last 114 110 Counter({11: 97, 'mixed': 13}) OK
+b09
+work/part.last 114 193 Counter({11: 186, 'mixed': 5, 'shifted': 2}) OK
+b10
+work/part.last 114 281 Counter({11: 253, 'mixed': 20, 'shifted': 8}) OK
+b11
+work/part.last 114 178 Counter({11: 177, 'mixed': 1}) OK
+b12
+work/part.last 114 130 Counter({11: 109, 'mixed': 21}) OK
+b13
+work/part.last 114 187 Counter({11: 180, 'mixed': 7}) OK
+b14
+work/part.last 114 160 Counter({11: 157, 'mixed': 3}) OK
+b15
+work/part.last 114 255 Counter({11: 247, 'mixed': 8}) OK
+b16
+work/part.last 114 59 Counter({11: 58, 'mixed': 1}) OK
+b17
+work/part.last 114 127 Counter({11: 125, 'mixed': 2}) OK
+b18
+work/part.last 114 393 Counter({11: 388, 'mixed': 5}) OK
+b19
+work/part.last 114 177 Counter({11: 174, 'mixed': 3}) OK
+b20
+work/part.last 114 99 Counter({11: 95, 'shifted': 2, 'mixed': 2}) OK
+b21
+work/part.last 114 124 Counter({11: 120, 'shifted': 4}) OK
+b22
+work/part.last 114 129 Counter({11: 127, 'mixed': 1, 'shifted': 1}) OK
+b23
+work/part.last 114 298 Counter({11: 291, 'mixed': 7}) OK
+Cross-check 2739 9629647 3852866 OK
+CPU 69.85329000000002 13.124385
+Orders 168765 simple 167039 remaining 1726 OK
+1726 checked 1567 solved 134 152 1091 157 33 remaining 159 OK
+Orders 167262 simple 166101 remaining 1161 OK
+1161 checked 1045 solved 224 173 527 98 23 remaining 116 OK
+Orders 145243 simple 143974 remaining 1269 OK
+1269 checked 1199 solved 137 107 791 153 11 remaining 70 OK
+Orders 179315 simple 177731 remaining 1584 OK
+1584 checked 1450 solved 151 109 1027 139 24 remaining 134 OK
+Orders 118870 simple 117274 remaining 1596 OK
+1596 checked 1401 solved 103 144 988 141 25 remaining 195 OK
+Orders 142661 simple 141415 remaining 1246 OK
+1246 checked 1124 solved 120 123 817 58 6 remaining 122 OK
+Orders 194334 simple 192262 remaining 2072 OK
+2072 checked 1904 solved 183 196 1266 201 58 remaining 168 OK
+Orders 165533 simple 163768 remaining 1765 OK
+1765 checked 1458 solved 245 354 739 97 23 remaining 307 OK
+Orders 168324 simple 166323 remaining 2001 OK
+2001 checked 1891 solved 376 378 977 139 21 remaining 110 OK
+Orders 157810 simple 155246 remaining 2564 OK
+2564 checked 2371 solved 614 192 1358 169 38 remaining 193 OK
+Orders 185365 simple 183319 remaining 2046 OK
+2046 checked 1765 solved 284 146 1116 188 31 remaining 281 OK
+Orders 157794 simple 154974 remaining 2820 OK
+2820 checked 2642 solved 179 419 1843 174 27 remaining 178 OK
+Orders 139027 simple 137225 remaining 1802 OK
+1802 checked 1672 solved 151 166 1169 146 40 remaining 130 OK
+Orders 167704 simple 165725 remaining 1979 OK
+1979 checked 1792 solved 155 162 1263 193 19 remaining 187 OK
+Orders 140203 simple 139195 remaining 1008 OK
+1008 checked 848 solved 63 44 609 118 14 remaining 160 OK
+Orders 122069 simple 120628 remaining 1441 OK
+1441 checked 1186 solved 209 56 705 174 42 remaining 255 OK
+Orders 157758 simple 156691 remaining 1067 OK
+1067 checked 1008 solved 123 227 571 81 6 remaining 59 OK
+Orders 177733 simple 176385 remaining 1348 OK
+1348 checked 1221 solved 103 198 807 76 37 remaining 127 OK
+Orders 155321 simple 152519 remaining 2802 OK
+2802 checked 2409 solved 186 233 1559 383 48 remaining 393 OK
+Orders 180425 simple 177967 remaining 2458 OK
+2458 checked 2281 solved 207 789 1115 155 15 remaining 177 OK
+Orders 171295 simple 170230 remaining 1065 OK
+1065 checked 966 solved 147 104 637 58 20 remaining 99 OK
+Orders 164071 simple 162549 remaining 1522 OK
+1522 checked 1398 solved 463 283 581 59 12 remaining 124 OK
+Orders 154090 simple 153054 remaining 1036 OK
+1036 checked 907 solved 63 35 669 112 28 remaining 129 OK
+Orders 171894 simple 169064 remaining 2830 OK
+2830 checked 2532 solved 130 100 1983 246 73 remaining 298 OK
