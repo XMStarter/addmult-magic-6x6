@@ -1,0 +1,157 @@
+N=32779 shapes=118 aliases=7207 cpu=0.489468
+1000 tests=106805 options=31224 pairs=78488 survivors=6434 third=26912 full=170 bare=32 cpu=0.830869
+2000 tests=316382 options=104893 pairs=328589 survivors=28283 third=127796 full=754 bare=106 cpu=1.18139
+3000 tests=462990 options=159628 pairs=505241 survivors=43717 third=204385 full=1201 bare=189 cpu=1.51006
+4000 tests=509273 options=177161 pairs=561917 survivors=47986 third=226550 full=1309 bare=198 cpu=1.82856
+5000 tests=710434 options=250672 pairs=823177 survivors=70104 third=332796 full=1892 bare=251 cpu=2.3122
+6000 tests=893541 options=321374 pairs=1086730 survivors=93103 third=446678 full=2598 bare=326 cpu=2.65085
+7000 tests=1039819 options=376456 pairs=1271243 survivors=109758 third=522613 full=3049 bare=389 cpu=2.96775
+8000 tests=1179342 options=424872 pairs=1442552 survivors=124952 third=600328 full=3529 bare=474 cpu=3.35685
+9000 tests=1331119 options=479749 pairs=1644902 survivors=143329 third=685743 full=4103 bare=559 cpu=3.7114
+10000 tests=1399920 options=503090 pairs=1715187 survivors=148798 third=710055 full=4193 bare=561 cpu=4.07701
+11000 tests=1456645 options=523032 pairs=1777735 survivors=153664 third=732890 full=4303 bare=575 cpu=4.41147
+12000 tests=1658807 options=592684 pairs=1997045 survivors=172009 third=819616 full=4820 bare=632 cpu=4.74687
+13000 tests=1809624 options=644653 pairs=2132605 survivors=183361 third=862443 full=5034 bare=651 cpu=5.09617
+14000 tests=1927503 options=686583 pairs=2241207 survivors=192336 third=897742 full=5238 bare=683 cpu=5.42181
+15000 tests=2861788 options=922388 pairs=2890889 survivors=245164 third=1128424 full=6685 bare=831 cpu=5.87603
+16000 tests=5031135 options=1508249 pairs=4644294 survivors=390985 third=1792819 full=10726 bare=1242 cpu=6.28787
+17000 tests=6963892 options=2084607 pairs=6628714 survivors=563809 third=2631161 full=16192 bare=1735 cpu=6.72129
+18000 tests=8350443 options=2468001 pairs=7897244 survivors=669790 third=3155956 full=19327 bare=2025 cpu=7.09749
+19000 tests=10662556 options=3050721 pairs=9605670 survivors=815424 third=3830209 full=23644 bare=2476 cpu=7.50549
+20000 tests=12859545 options=3683195 pairs=11665437 survivors=988842 third=4660685 full=28558 bare=2935 cpu=7.89048
+21000 tests=14972085 options=4342095 pairs=13944516 survivors=1188445 third=5659450 full=34939 bare=3475 cpu=8.35659
+22000 tests=16422556 options=4750354 pairs=15161525 survivors=1293756 third=6164946 full=38192 bare=3813 cpu=8.74137
+23000 tests=18408267 options=5335927 pairs=17140760 survivors=1458575 third=6942439 full=42872 bare=4297 cpu=9.12551
+24000 tests=20242229 options=5929038 pairs=19189642 survivors=1632073 third=7754071 full=48012 bare=4804 cpu=9.5232
+25000 tests=22153139 options=6462210 pairs=20986367 survivors=1780982 third=8493303 full=52447 bare=5273 cpu=9.90619
+26000 tests=23967900 options=6898625 pairs=22190735 survivors=1879594 third=8937689 full=55361 bare=5585 cpu=10.2996
+27000 tests=25581213 options=7329145 pairs=23706165 survivors=2011944 third=9598455 full=59582 bare=5987 cpu=10.678
+28000 tests=28042326 options=8030010 pairs=25823391 survivors=2190718 third=10397983 full=64319 bare=6469 cpu=11.0913
+29000 tests=30369131 options=8772480 pairs=28624547 survivors=2430807 third=11652897 full=72127 bare=7216 cpu=11.5095
+30000 tests=31153836 options=8976723 pairs=29300493 survivors=2485940 third=11923219 full=73678 bare=7373 cpu=11.873
+31000 tests=34026260 options=9690569 pairs=31703503 survivors=2690565 third=12938982 full=79849 bare=8113 cpu=12.3474
+32000 tests=35301076 options=10048355 pairs=32977664 survivors=2799965 third=13518156 full=83410 bare=8498 cpu=12.7369
+33000 tests=37116379 options=10576160 pairs=34813902 survivors=2953400 third=14330001 full=88461 bare=8991 cpu=13.21
+34000 tests=39364117 options=11255780 pairs=37070409 survivors=3143607 third=15194426 full=94043 bare=9577 cpu=13.6628
+35000 tests=40835562 options=11758034 pairs=39061226 survivors=3310329 third=16027206 full=99066 bare=10021 cpu=14.0432
+36000 tests=41912863 options=12130807 pairs=40449730 survivors=3426797 third=16581392 full=102381 bare=10369 cpu=14.3971
+37000 tests=43971422 options=12819483 pairs=42867658 survivors=3629863 third=17539874 full=108319 bare=10930 cpu=14.8093
+0 copies=24630 codes=1313 masks=146 combos=3595980
+1 copies=3356 codes=512 masks=324 combos=1087344
+2 copies=9868 codes=1056 masks=840 combos=8289120
+3 copies=20304 codes=1056 masks=163 combos=3309552
+4 copies=3310 codes=489 masks=464 combos=1535840
+5 copies=1028 codes=271 masks=365 combos=375220
+6 copies=384 codes=82 masks=122 combos=46848
+7 copies=9482 codes=746 masks=679 combos=6438278
+8 copies=8914 codes=746 masks=773 combos=6890522
+9 copies=7760 codes=575 masks=185 combos=1435600
+10 copies=1596 codes=254 masks=505 combos=805980
+11 copies=1032 codes=94 masks=26 combos=26832
+12 copies=1728 codes=240 masks=212 combos=366336
+13 copies=2046 codes=355 masks=720 combos=1473120
+14 copies=72 codes=30 masks=91 combos=6552
+15 copies=208 codes=56 masks=41 combos=8528
+16 copies=1392 codes=140 masks=32 combos=44544
+17 copies=756 codes=209 masks=721 combos=545076
+18 copies=1068 codes=209 masks=597 combos=637596
+19 copies=80 codes=30 masks=562 combos=44960
+20 copies=40 codes=30 masks=904 combos=36160
+21 copies=40 codes=30 masks=707 combos=28280
+22 copies=104 codes=30 masks=153 combos=15912
+23 copies=120 codes=56 masks=610 combos=73200
+24 copies=52 codes=30 masks=334 combos=17368
+25 copies=6984 codes=337 masks=92 combos=642528
+26 copies=420 codes=106 masks=687 combos=288540
+27 copies=20 codes=15 masks=198 combos=3960
+28 copies=20 codes=15 masks=421 combos=8420
+29 copies=20 codes=15 masks=72 combos=1440
+30 copies=15 codes=15 masks=242 combos=3630
+31 copies=15 codes=15 masks=346 combos=5190
+32 copies=20 codes=15 masks=169 combos=3380
+33 copies=20 codes=15 masks=44 combos=880
+34 copies=134 codes=63 masks=84 combos=11256
+35 copies=284 codes=63 masks=66 combos=18744
+36 copies=109 codes=63 masks=332 combos=36188
+37 copies=176 codes=63 masks=94 combos=16544
+38 copies=3512 codes=331 masks=181 combos=635672
+39 copies=3060 codes=435 masks=695 combos=2126700
+40 copies=8700 codes=435 masks=89 combos=774300
+41 copies=1324 codes=177 masks=303 combos=401172
+42 copies=158 codes=60 masks=464 combos=73312
+43 copies=122 codes=60 masks=1107 combos=135054
+44 copies=487 codes=151 masks=1189 combos=579043
+45 copies=20 codes=15 masks=256 combos=5120
+46 copies=12 codes=8 masks=198 combos=2376
+47 copies=12 codes=8 masks=198 combos=2376
+48 copies=12 codes=8 masks=145 combos=1740
+49 copies=6 codes=8 masks=319 combos=1914
+50 copies=12 codes=8 masks=266 combos=3192
+51 copies=6 codes=8 masks=755 combos=4530
+52 copies=6 codes=8 masks=204 combos=1224
+53 copies=12 codes=8 masks=53 combos=636
+54 copies=45 codes=30 masks=928 combos=41760
+55 copies=90 codes=30 masks=472 combos=42480
+56 copies=45 codes=30 masks=1108 combos=49860
+57 copies=45 codes=30 masks=923 combos=41535
+58 copies=48 codes=16 masks=16 combos=768
+59 copies=24 codes=16 masks=134 combos=3216
+60 copies=17 codes=16 masks=111 combos=1887
+61 copies=110 codes=44 masks=80 combos=8800
+62 copies=17 codes=16 masks=466 combos=7922
+63 copies=24 codes=16 masks=182 combos=4368
+64 copies=17 codes=16 masks=301 combos=5117
+65 copies=17 codes=16 masks=294 combos=4998
+66 copies=17 codes=16 masks=296 combos=5032
+67 copies=34 codes=16 masks=93 combos=3162
+68 copies=140 codes=44 masks=99 combos=13860
+69 copies=134 codes=44 masks=65 combos=8710
+70 copies=84 codes=11 masks=17 combos=1428
+71 copies=68 codes=22 masks=242 combos=16456
+72 copies=32 codes=22 masks=538 combos=17216
+73 copies=602 codes=123 masks=602 combos=362404
+74 copies=840 codes=184 masks=622 combos=522480
+75 copies=50 codes=29 masks=525 combos=26250
+76 copies=83 codes=48 masks=1221 combos=101343
+77 copies=124 codes=48 masks=300 combos=37200
+78 copies=92 codes=48 masks=583 combos=53636
+79 copies=364 codes=76 masks=254 combos=92456
+80 copies=14 codes=8 masks=462 combos=6468
+81 copies=14 codes=8 masks=116 combos=1624
+82 copies=14 codes=8 masks=280 combos=3920
+83 copies=7 codes=8 masks=322 combos=2254
+84 copies=42 codes=8 masks=9 combos=378
+85 copies=8 codes=2 masks=121 combos=968
+86 copies=8 codes=6 masks=63 combos=504
+87 copies=8 codes=6 masks=99 combos=792
+88 copies=16 codes=6 masks=55 combos=880
+89 copies=28 codes=14 masks=349 combos=9772
+90 copies=30 codes=22 masks=1206 combos=36180
+91 copies=6 codes=8 masks=219 combos=1314
+92 copies=36 codes=8 masks=14 combos=504
+93 copies=28 codes=13 masks=44 combos=1232
+94 copies=12 codes=13 masks=237 combos=2844
+95 copies=12 codes=13 masks=146 combos=1752
+96 copies=24 codes=13 masks=37 combos=888
+97 copies=12 codes=13 masks=237 combos=2844
+98 copies=28 codes=13 masks=62 combos=1736
+99 copies=28 codes=13 masks=78 combos=2184
+100 copies=36 codes=18 masks=398 combos=14328
+101 copies=4 codes=2 masks=12 combos=48
+102 copies=4 codes=2 masks=1 combos=4
+103 copies=8 codes=2 masks=6 combos=48
+104 copies=4 codes=2 masks=4 combos=16
+105 copies=12 codes=5 masks=35 combos=420
+106 copies=156 codes=17 masks=85 combos=13260
+107 copies=50 codes=28 masks=585 combos=29250
+108 copies=132 codes=45 masks=302 combos=39864
+109 copies=13 codes=14 masks=1016 combos=13208
+110 copies=120 codes=26 masks=47 combos=5640
+111 copies=32 codes=22 masks=515 combos=16480
+112 copies=6 codes=4 masks=32 combos=192
+113 copies=6 codes=4 masks=72 combos=432
+114 copies=24 codes=5 masks=94 combos=2256
+115 copies=8 codes=6 masks=38 combos=304
+116 copies=8 codes=6 masks=63 combos=504
+117 copies=16 codes=6 masks=34 combos=544
+bare=11131 full=109979 raw=3183545 nt=319581 matched=37512 tested=44613989 cpu=15.027

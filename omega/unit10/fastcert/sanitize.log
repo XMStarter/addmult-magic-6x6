@@ -1,0 +1,27 @@
+4433 boards=2504 orders=51581 direct=49136 split=1918 left=527 OK CPU=0.182s RSS_max=9216 KiB
+4333 boards=27351 orders=682155 direct=648758 split=28307 left=5090 OK CPU=2.097s RSS_max=9216 KiB
+accepted 426 rejected 682
+1 cell longer than four
+51 constant is not positive
+2 decreasing board index
+1 duplicate monomial
+3 expected JSON integer
+1 expected a permutation
+1 extra certificate
+1 extra unresolved order
+1 identical split axes
+1 incorrect line profile
+6 invalid JSON structure
+1 invalid board symbol
+1 invalid order number
+1 invalid split index
+1 missing board
+1 missing certificate
+1 missing field
+1 missing unresolved order
+91 negative linear term
+80 negative quadratic term
+432 negative upper set
+1 trailing JSON after null
+1 trailing JSON data
+1 unresolved order mismatch

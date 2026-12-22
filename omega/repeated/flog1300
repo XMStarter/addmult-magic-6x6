@@ -1,0 +1,3 @@
+1300 case=2 pre=188662 checked=1267718 support=685014 full=71120 left=1607200 built=476382 tuples=109232771 good=1607134 doubles=1525289 active=2651 overflow=0 max=178 CPU=6.84267
+1300 case=3 pre=236981 checked=1702635 support=979620 full=127582 left=2852432 built=698856 tuples=186224553 good=2852308 doubles=2660468 active=3344 overflow=0 max=178 CPU=11.3846
+1300 case=22 pre=620555 checked=4814686 support=2808760 full=389633 left=9301898 built=2024168 tuples=513872815 good=9301260 doubles=8512746 active=7135 overflow=0 max=183 CPU=34.0274

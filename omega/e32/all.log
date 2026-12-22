@@ -1,0 +1,16 @@
+0 rows=2882040 grids=12 diagonals=0 valid=0 cpu=0.385345
+1 rows=3097728 grids=0 diagonals=0 valid=0 cpu=0.829086
+2 rows=3477682 grids=20 diagonals=4 valid=0 cpu=1.37836
+3 rows=3749988 grids=12 diagonals=12 valid=0 cpu=1.97494
+4 rows=3358930 grids=28 diagonals=8 valid=0 cpu=2.52204
+5 rows=3465222 grids=22 diagonals=4 valid=2 cpu=3.03661
+6 rows=3337042 grids=24 diagonals=16 valid=0 cpu=3.57055
+7 rows=5283128 grids=40 diagonals=8 valid=0 cpu=4.38562
+8 rows=4927634 grids=52 diagonals=16 valid=0 cpu=5.15224
+9 rows=5091024 grids=51 diagonals=17 valid=0 cpu=5.97133
+10 rows=4953588 grids=62 diagonals=26 valid=0 cpu=6.76785
+11 rows=5300548 grids=12 diagonals=4 valid=4 cpu=7.641
+12 rows=3135686 grids=16 diagonals=8 valid=0 cpu=8.07541
+13 rows=3388096 grids=16 diagonals=2 valid=0 cpu=8.63092
+14 rows=3286566 grids=28 diagonals=20 valid=4 cpu=9.15619
+15 rows=3486040 grids=8 diagonals=8 valid=0 cpu=9.78755
