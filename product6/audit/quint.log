@@ -1,0 +1,10 @@
+
+real	0m7.329s
+user	0m2.011s
+sys	0m0.855s
+targets=275396 x=24072290 active_q=1590040 max_q=62500000 max_t=15147 cpu=2.614
+broad=1861210420 accepted=460482511 peak_bin=290905 fields=25,66,261,1352,14820,14848 cpu=27.285
+
+real	1m8.913s
+user	0m27.219s
+sys	0m0.072s

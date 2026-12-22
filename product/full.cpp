@@ -1,0 +1,70 @@
+#include "gen.hpp"
+struct Row{
+  unsigned short a,b,c,d,e;
+  bool dis(const Row&v)const{
+     for(auto x:{a,b,c,d,e})if(x==v.a||x==v.b||x==v.c||x==v.d||x==v.e)return false;
+     return true;
+  }
+};
+constexpr int bits=14;
+constexpr U low=(1<<bits)-1;
+constexpr int offset=34;
+constexpr U mask=(1ULL<<offset)-1;
+// Keep only a,b,c,d,total. 6+8+9+11=34, and 16 for total.
+inline U code(int a,int b,int c,int d,int t,int q){
+  assert(0<a&&a<64&&b<256&&c<512&&d<2048&&t<65536);
+  return a+(b<<6)+(c<<14)+(U(d)<<23)+(U(t)<<34)+((q&low)<<50);
+}
+inline Row line(U w){
+    int a=w&63,b=(w>>6)&255,c=(w>>14)&511,d=(w>>23)&2047,t=(w>>34)&65535;
+    return Row{(unsigned short)a,(unsigned short)b,(unsigned short)c,(unsigned short)d,(unsigned short)(t-a-b-c-d)};
+}
+#include "group.hpp"
+#include "attach.hpp"
+int main(int argc,char**argv){
+   Param z(stoull(argv[1]),atoi(argv[2]));
+   Groups g(z);
+   vector<vector<U>> bins(1+(z.high>>bits));
+   U count=0,same=0,keys=0,matches=0,anchors=0;
+   z.gen([&](int a,int b,int c,int d,int e,int t,U q){
+     count++;bins[q>>bits].push_back(code(a,b,c,d,t,q));
+   });
+   cerr<<"enumerated="<<count<<" CPU="<<clock()*1e-6<<endl;
+   vector<int>lp(z.n+1);
+   for(int i=2;i<=z.n;i++)if(!lp[i])for(int j=i;j<=z.n;j+=i)lp[j]=i;
+   int peak=0;U passes=0;
+   for(int h=0;auto &bin:bins){
+      auto w=bin.data();
+      sort(bin.begin(),bin.end());
+      for(int i=0,j;i<int(bin.size());i=j){
+          U u=w[i]>>offset;
+          for(j=i+1;j<int(bin.size())&&(w[j]>>offset)==u;j++);
+          if(j==i+1)continue;
+          same++;
+          int t=u&65535;U q=(u>>16)+(h<<bits);
+          int mx=0,min1=z.n,min2=z.n;
+          for(int k=i;k<j;k++){
+             Row a=line(w[k]);assert(U(a.a)*a.b*a.c*a.d*a.e==q);
+             mx=max({lp[a.a],lp[a.b],lp[a.c],lp[a.d],lp[a.e]});
+             if(2*mx+10>t)break;
+             for(int l=k+1;l<j;l++){
+                Row b=line(w[l]);if(!a.dis(b))continue;
+                min1=min<int>(min1,min(a.e,b.e));min2=min<int>(min2,max(a.e,b.e));
+             }
+          }
+          if(min1==z.n)continue;
+          keys++;
+          peak=max(peak,j-i);
+          g.add(q,t,min1,min2,mx,w+i,j-i);
+      }
+      vector<U>().swap(bin);
+      h++;
+   }
+   cerr<<"same="<<same<<" keys="<<keys<<" groups="<<g.pool.size()<<" lines="<<g.lines.size()<<" peak="<<peak<<" CPU="<<clock()*1e-6<<endl;
+   assert(z.n<=5000&&z.s0==544&&z.B==1000000000);
+   load("e544");
+   g.sweep([&](int S,U p,int xmax,vector<unsigned>&list){
+       return check(g,S,p,xmax,list);
+   });
+   cerr<<"accepted="<<accepted<<" working="<<working<<" lines="<<totalLines<<" maxline="<<mc<<" maxval="<<mvalues<<" calls="<<calls<<" nodes="<<nodes<<" leaves="<<leaves<<endl;
+}

@@ -1,0 +1,2 @@
+log_check=23900 one_ulp_below_floor=2 min_step=63
+all=662279 accepted=275396 range_count=1453535 pairs=371238065 peak=18207 steps=21822446 cpu=10.371

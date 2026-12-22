@@ -1,0 +1,3 @@
+Setup CPU 2.22483
+windows=20069 blocks=10104 blocked=3724 twisted=13523 overlap=2822 overfail=57 pruned=4969 depth 1105880 4641967 10594020 1968610 2765 0 0 0 0 0
+S=472 goals=29275 tuples=93176920 hit=2679899 groups14=26200 max=1800 calls=1554230 nodes=18313242 pairs=1548281 branch=1105880 leaves=0 cpu=7.88664

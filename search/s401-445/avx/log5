@@ -1,0 +1,4 @@
+Setup CPU 1.08178
+S=436 goals=252187 tuples=50410937 hit=22815569 groups14=227088 max=1791 calls=8026914 nodes=195484102 pairs=7987452 branch=5356473 leaves=0 cpu=37.8626
+S=437 goals=509581 tuples=101703652 hit=46038157 groups14=457621 max=1791 calls=16386413 nodes=381995351 pairs=16307866 branch=11123577 leaves=0 cpu=73.4728
+run: solve.hpp:144: void solve(U, std::vector<Line>&): Assertion `sz<128' failed.

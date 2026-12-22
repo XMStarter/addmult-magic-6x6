@@ -1,0 +1,17 @@
+Setup CPU 0.045283
+S=275 goals=5 tuples=5743 hit=26 groups14=0 max=0 calls=0 nodes=0 leaves=0 cpu=0.061682
+S=280 goals=30 tuples=36522 hit=224 groups14=4 max=22 calls=0 nodes=0 leaves=0 cpu=0.077119
+S=285 goals=128 tuples=184385 hit=1341 groups14=31 max=60 calls=5 nodes=0 leaves=0 cpu=0.094366
+S=290 goals=475 tuples=498976 hit=6155 groups14=156 max=71 calls=36 nodes=0 leaves=0 cpu=0.113846
+S=295 goals=1346 tuples=1164180 hit=22039 groups14=562 max=103 calls=243 nodes=0 leaves=0 cpu=0.137181
+S=300 goals=3266 tuples=2487180 hit=65677 groups14=1646 max=165 calls=982 nodes=0 leaves=0 cpu=0.183399
+S=305 goals=7050 tuples=4575881 hit=171088 groups14=4068 max=255 calls=3332 nodes=12 leaves=0 cpu=0.247968
+S=310 goals=13719 tuples=8086426 hit=392708 groups14=8787 max=362 calls=9296 nodes=239 leaves=0 cpu=0.331598
+S=315 goals=24559 tuples=12872124 hit=814049 groups14=17000 max=410 calls=22798 nodes=1261 leaves=0 cpu=0.419676
+S=320 goals=41159 tuples=19814676 hit=1543869 groups14=30038 max=525 calls=50172 nodes=6176 leaves=0 cpu=0.579927
+S=325 goals=65194 tuples=29232073 hit=2728070 groups14=49654 max=571 calls=100829 nodes=21819 leaves=0 cpu=0.821406
+S=330 goals=98991 tuples=41121749 hit=4540473 groups14=77890 max=631 calls=188052 nodes=65522 leaves=0 cpu=1.16472
+S=335 goals=144863 tuples=57151167 hit=7211630 groups14=116923 max=685 calls=335408 nodes=181922 leaves=0 cpu=1.76732
+S=340 goals=205451 tuples=77348925 hit=10976960 groups14=168970 max=903 calls=565091 nodes=447849 leaves=0 cpu=2.70125
+S=345 goals=283598 tuples=101644853 hit=16129284 groups14=236915 max=903 calls=915590 nodes=992289 leaves=0 cpu=4.17253
+S=350 goals=383020 tuples=131071714 hit=22987299 groups14=323987 max=925 calls=1436490 nodes=2115283 leaves=0 cpu=6.69751

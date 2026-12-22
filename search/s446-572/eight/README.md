@@ -1,0 +1,19 @@
+# Choosing the next line by eight cells
+
+The combinatorial stage of [rare](../rare/README.md) with a new order of traversal. For building, `bash build.sh` is available in this directory. It trains on a part of the groups of S = 478 and compares the counters before and after profiling. For an ordinary build the GCC command from the [folder README](../README.md) suffices. The working check takes both diagonals into account from the first step and performs the 2×2 check. The restrictions on the numbers, sums and capacity are the same as in rare. The 27/28 control changes the sum of one diagonal only in a temporary test build.
+
+## Exactness
+
+In every node h pairwise disjoint rows and v pairwise disjoint columns have already been chosen. Any chosen column meets every chosen row in exactly one number. The numbers of the rows not yet met by columns must be covered by some future columns, and vice versa. Therefore **any** such cell can be chosen, and all admissible lines of the corresponding direction that contain it can be tried in turn. Zero support means the branch is impossible. All cells may be examined to choose the best one, but for completeness of the search any non-empty group of obligatory cells suffices.
+
+1. The first row and the first column through the common maximum are chosen as in the original version. After the third line is added, exactly 10 numbers of the two chosen parallel lines are not yet covered by crossing lines. We take the eight of these ten with the smallest internal indices. On these eight cells a line of the direction opposite to the last added one is always required. Hence after the next step h = v = 2 is guaranteed.
+2. Now there are exactly eight uncovered numbers of each direction. We choose the first four in each direction. In the internal indices the numbers with the smaller frequency in the full group of 6-sets with the given S and P come first.
+3. For the eight cells the numbers of supporting lines are counted and the smallest is chosen. With AVX-512 four counters are packed into one 64-bit word, 16 bits per counter. After summing over eight 64-bit words and combining the two results, the minimum is found with `_mm_minpos_epu16`. The number of lines of a group does not exceed 8192, so there are no carries between the parts of a word.
+4. After the fifth line is chosen, and further on, we return to the complete coverage checks. When a row is added, the coverage by the available columns is checked first. Only on success are the masks `sep` for the other rows needed. For adding a column the directions are swapped. The three initial levels are selected by a template parameter.
+5. Both diagonals take part from the initial node. After every line is chosen, two disjoint diagonal candidates that cross every chosen line exactly once must exist. If, when the fifth or a later line is chosen, three diagonal options with intersection masks U,V,W remain, any future line must lie in
+
+       (U ∩ V) ∪ ((U ∪ V) ∩ W).
+
+   For two candidates the intersection of their masks suffices. This intermediate filter can admit extra lines, because with three options it does not check which pair of diagonals is actually disjoint. The compatibility of the pair at the current step is checked separately by `match`. The subsequent steps narrow the set of diagonals monotonically. The 2×2 check of `blocks.hpp` after six rows and columns in total have been chosen is kept, as is the final check that the permutation of the diagonals has only cycles of length two.
+
+The control is run with P = 0 on 360 sets with 14 known lines. Each of the 36 positions of the maximum is checked ten times. In addition to the target lines, from 20 to 1556 extraneous lines are introduced. With P = 0 only the compatibility of the lines and the correct reconstruction of the square are checked. This is a control of the algorithm; its numbers are not solutions of the problem.

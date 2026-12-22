@@ -1,0 +1,3 @@
+Setup CPU 0.276565
+S=395 goals=100039 tuples=23402508 hit=8712662 groups14=90239 max=1355 calls=1595610 nodes=17742260 leaves=0 cpu=20.8353
+S=397 goals=310648 tuples=71469812 hit=26965824 groups14=280439 max=1437 calls=4982798 nodes=58471412 leaves=0 cpu=68.0316

@@ -1,0 +1,317 @@
+support=3 2 3 11 n=69 tuples=23007570 Ps=1159 pairs=420748 lines=18500284 peak=219 jobs=378559 cpu=0.098272
+progress 3 10000 of 378559 cpu=0.474551
+progress 3 20000 of 378559 cpu=0.486549
+progress 3 30000 of 378559 cpu=0.515343
+progress 3 40000 of 378559 cpu=0.547331
+progress 3 50000 of 378559 cpu=0.5813
+progress 3 60000 of 378559 cpu=0.613456
+progress 3 70000 of 378559 cpu=0.643675
+progress 3 80000 of 378559 cpu=0.663657
+progress 3 90000 of 378559 cpu=0.675573
+progress 3 100000 of 378559 cpu=0.679574
+progress 3 110000 of 378559 cpu=0.6863
+progress 3 120000 of 378559 cpu=0.714197
+progress 3 130000 of 378559 cpu=0.754859
+progress 3 140000 of 378559 cpu=0.817126
+progress 3 150000 of 378559 cpu=0.894554
+progress 3 160000 of 378559 cpu=0.974874
+progress 3 170000 of 378559 cpu=1.03835
+progress 3 180000 of 378559 cpu=1.07653
+progress 3 190000 of 378559 cpu=1.10153
+progress 3 200000 of 378559 cpu=1.10956
+progress 3 210000 of 378559 cpu=1.11616
+progress 3 220000 of 378559 cpu=1.14017
+progress 3 230000 of 378559 cpu=1.17837
+progress 3 240000 of 378559 cpu=1.23435
+progress 3 250000 of 378559 cpu=1.30887
+progress 3 260000 of 378559 cpu=1.38614
+progress 3 270000 of 378559 cpu=1.46029
+progress 3 280000 of 378559 cpu=1.50428
+progress 3 290000 of 378559 cpu=1.50828
+progress 3 300000 of 378559 cpu=1.52038
+progress 3 310000 of 378559 cpu=1.53686
+progress 3 320000 of 378559 cpu=1.55286
+progress 3 330000 of 378559 cpu=1.58086
+batch 3 330682 of 378559 sift=129340 nodes=2566844 cpu=1.58486
+progress 3 340682 of 378559 cpu=1.6956
+progress 3 350682 of 378559 cpu=1.7036
+progress 3 360682 of 378559 cpu=1.7076
+progress 3 370682 of 378559 cpu=1.71418
+batch 3 378559 of 378559 sift=133454 nodes=2593895 cpu=1.71818
+support=4 2 3 13 n=66 tuples=18160257 Ps=993 pairs=349530 lines=13858705 peak=195 jobs=301509 cpu=1.74842
+progress 4 10000 of 301509 cpu=1.92406
+progress 4 20000 of 301509 cpu=1.93604
+progress 4 30000 of 301509 cpu=1.95603
+progress 4 40000 of 301509 cpu=1.98003
+progress 4 50000 of 301509 cpu=2.01022
+progress 4 60000 of 301509 cpu=2.04243
+progress 4 70000 of 301509 cpu=2.06953
+progress 4 80000 of 301509 cpu=2.08769
+progress 4 90000 of 301509 cpu=2.09169
+progress 4 100000 of 301509 cpu=2.09969
+progress 4 110000 of 301509 cpu=2.1223
+progress 4 120000 of 301509 cpu=2.15663
+progress 4 130000 of 301509 cpu=2.20689
+progress 4 140000 of 301509 cpu=2.26873
+progress 4 150000 of 301509 cpu=2.32766
+progress 4 160000 of 301509 cpu=2.36765
+progress 4 170000 of 301509 cpu=2.39565
+progress 4 180000 of 301509 cpu=2.41564
+progress 4 190000 of 301509 cpu=2.41946
+progress 4 200000 of 301509 cpu=2.43544
+progress 4 210000 of 301509 cpu=2.46556
+progress 4 220000 of 301509 cpu=2.50693
+progress 4 230000 of 301509 cpu=2.55923
+progress 4 240000 of 301509 cpu=2.60938
+progress 4 250000 of 301509 cpu=2.64144
+progress 4 260000 of 301509 cpu=2.65363
+progress 4 270000 of 301509 cpu=2.65763
+progress 4 280000 of 301509 cpu=2.66963
+progress 4 290000 of 301509 cpu=2.67763
+progress 4 300000 of 301509 cpu=2.68783
+batch 4 301509 of 301509 sift=234824 nodes=3599837 cpu=2.68783
+support=5 2 3 17 n=63 tuples=12787892 Ps=802 pairs=256759 lines=8810652 peak=148 jobs=226612 cpu=2.71838
+progress 5 10000 of 226612 cpu=2.83291
+progress 5 20000 of 226612 cpu=2.84491
+progress 5 30000 of 226612 cpu=2.86488
+progress 5 40000 of 226612 cpu=2.89282
+progress 5 50000 of 226612 cpu=2.92695
+progress 5 60000 of 226612 cpu=2.96118
+progress 5 70000 of 226612 cpu=2.97711
+progress 5 80000 of 226612 cpu=2.9851
+progress 5 90000 of 226612 cpu=2.98909
+progress 5 100000 of 226612 cpu=3.00107
+progress 5 110000 of 226612 cpu=3.02906
+progress 5 120000 of 226612 cpu=3.0633
+progress 5 130000 of 226612 cpu=3.10459
+progress 5 140000 of 226612 cpu=3.14481
+progress 5 150000 of 226612 cpu=3.16701
+progress 5 160000 of 226612 cpu=3.17501
+progress 5 170000 of 226612 cpu=3.18301
+progress 5 180000 of 226612 cpu=3.19726
+progress 5 190000 of 226612 cpu=3.21722
+progress 5 200000 of 226612 cpu=3.24114
+progress 5 210000 of 226612 cpu=3.24912
+progress 5 220000 of 226612 cpu=3.25309
+batch 5 226612 of 226612 sift=301104 nodes=3849305 cpu=3.25309
+support=6 2 3 19 n=61 tuples=11229848 Ps=707 pairs=225998 lines=7376608 peak=139 jobs=185223 cpu=3.28732
+progress 6 10000 of 185223 cpu=3.40136
+progress 6 20000 of 185223 cpu=3.41332
+progress 6 30000 of 185223 cpu=3.43968
+progress 6 40000 of 185223 cpu=3.47099
+progress 6 50000 of 185223 cpu=3.50415
+progress 6 60000 of 185223 cpu=3.52587
+progress 6 70000 of 185223 cpu=3.542
+progress 6 80000 of 185223 cpu=3.54532
+progress 6 90000 of 185223 cpu=3.55957
+progress 6 100000 of 185223 cpu=3.58358
+progress 6 110000 of 185223 cpu=3.61781
+progress 6 120000 of 185223 cpu=3.6607
+progress 6 130000 of 185223 cpu=3.6967
+progress 6 140000 of 185223 cpu=3.71405
+progress 6 150000 of 185223 cpu=3.71808
+progress 6 160000 of 185223 cpu=3.72608
+progress 6 170000 of 185223 cpu=3.74281
+progress 6 180000 of 185223 cpu=3.75639
+batch 6 185223 of 185223 sift=355326 nodes=3999910 cpu=3.76038
+support=7 2 3 23 n=59 tuples=9175789 Ps=623 pairs=181656 lines=5522011 peak=113 jobs=152583 cpu=3.7804
+progress 7 10000 of 152583 cpu=3.85782
+progress 7 20000 of 152583 cpu=3.87435
+progress 7 30000 of 152583 cpu=3.90277
+progress 7 40000 of 152583 cpu=3.92817
+progress 7 50000 of 152583 cpu=3.95159
+progress 7 60000 of 152583 cpu=3.9737
+progress 7 70000 of 152583 cpu=3.97882
+progress 7 80000 of 152583 cpu=3.98688
+progress 7 90000 of 152583 cpu=3.99881
+progress 7 100000 of 152583 cpu=4.02286
+progress 7 110000 of 152583 cpu=4.05823
+progress 7 120000 of 152583 cpu=4.08754
+progress 7 130000 of 152583 cpu=4.09941
+progress 7 140000 of 152583 cpu=4.10341
+progress 7 150000 of 152583 cpu=4.10736
+batch 7 152583 of 152583 sift=392478 nodes=4060318 cpu=4.10736
+support=8 2 3 29 n=57 tuples=7356140 Ps=504 pairs=140677 lines=3909235 peak=99 jobs=108119 cpu=4.12725
+progress 8 10000 of 108119 cpu=4.18414
+progress 8 20000 of 108119 cpu=4.19614
+progress 8 30000 of 108119 cpu=4.21608
+progress 8 40000 of 108119 cpu=4.24229
+progress 8 50000 of 108119 cpu=4.25978
+progress 8 60000 of 108119 cpu=4.27017
+progress 8 70000 of 108119 cpu=4.27382
+progress 8 80000 of 108119 cpu=4.28181
+progress 8 90000 of 108119 cpu=4.29059
+progress 8 100000 of 108119 cpu=4.29937
+batch 8 108119 of 108119 sift=413116 nodes=4074728 cpu=4.30332
+support=9 2 3 31 n=57 tuples=6925385 Ps=468 pairs=129680 lines=3530290 peak=93 jobs=102622 cpu=4.31921
+progress 9 10000 of 102622 cpu=4.36824
+progress 9 20000 of 102622 cpu=4.38424
+progress 9 30000 of 102622 cpu=4.40996
+progress 9 40000 of 102622 cpu=4.43787
+progress 9 50000 of 102622 cpu=4.45388
+progress 9 60000 of 102622 cpu=4.45789
+progress 9 70000 of 102622 cpu=4.46188
+progress 9 80000 of 102622 cpu=4.46988
+progress 9 90000 of 102622 cpu=4.47788
+progress 9 100000 of 102622 cpu=4.4859
+batch 9 102622 of 102622 sift=430706 nodes=4086694 cpu=4.48989
+support=10 2 3 37 n=55 tuples=6058134 Ps=420 pairs=108024 lines=2802020 peak=86 jobs=83712 cpu=4.50796
+progress 10 10000 of 83712 cpu=4.5442
+progress 10 20000 of 83712 cpu=4.56018
+progress 10 30000 of 83712 cpu=4.5842
+progress 10 40000 of 83712 cpu=4.60418
+progress 10 50000 of 83712 cpu=4.61618
+progress 10 60000 of 83712 cpu=4.62018
+progress 10 70000 of 83712 cpu=4.62418
+progress 10 80000 of 83712 cpu=4.63217
+batch 10 83712 of 83712 sift=443836 nodes=4093114 cpu=4.63217
+support=11 2 3 41 n=54 tuples=5644023 Ps=392 pairs=97329 lines=2456016 peak=84 jobs=76821 cpu=4.64236
+progress 11 10000 of 76821 cpu=4.68254
+progress 11 20000 of 76821 cpu=4.69855
+progress 11 30000 of 76821 cpu=4.72073
+progress 11 40000 of 76821 cpu=4.74072
+progress 11 50000 of 76821 cpu=4.74472
+progress 11 60000 of 76821 cpu=4.74872
+progress 11 70000 of 76821 cpu=4.75272
+batch 11 76821 of 76821 sift=455778 nodes=4097780 cpu=4.75672
+support=12 2 3 43 n=54 tuples=5466654 Ps=372 pairs=92574 lines=2306838 peak=84 jobs=73670 cpu=4.77095
+progress 12 10000 of 73670 cpu=4.80519
+progress 12 20000 of 73670 cpu=4.8213
+progress 12 30000 of 73670 cpu=4.83774
+progress 12 40000 of 73670 cpu=4.85816
+progress 12 50000 of 73670 cpu=4.86616
+progress 12 60000 of 73670 cpu=4.87016
+progress 12 70000 of 73670 cpu=4.87821
+batch 12 73670 of 73670 sift=467303 nodes=4101844 cpu=4.87821
+support=13 2 3 47 n=53 tuples=5157835 Ps=342 pairs=84604 lines=2058764 peak=78 jobs=46176 cpu=4.89241
+progress 13 10000 of 46176 cpu=4.92036
+progress 13 20000 of 46176 cpu=4.94028
+progress 13 30000 of 46176 cpu=4.96027
+progress 13 40000 of 46176 cpu=4.97626
+batch 13 46176 of 46176 sift=477693 nodes=4104520 cpu=4.97626
+support=14 2 3 53 n=52 tuples=4773043 Ps=320 pairs=74203 lines=1747111 peak=70 jobs=41536 cpu=4.99229
+progress 14 10000 of 41536 cpu=5.01626
+progress 14 20000 of 41536 cpu=5.02826
+progress 14 30000 of 41536 cpu=5.04426
+progress 14 40000 of 41536 cpu=5.05442
+batch 14 41536 of 41536 sift=486451 nodes=4106111 cpu=5.05442
+support=15 2 3 59 n=52 tuples=4457288 Ps=283 pairs=65268 lines=1497586 peak=68 jobs=38754 cpu=5.06242
+progress 15 10000 of 38754 cpu=5.09042
+progress 15 20000 of 38754 cpu=5.10243
+progress 15 30000 of 38754 cpu=5.11975
+batch 15 38754 of 38754 sift=493884 nodes=4107168 cpu=5.12775
+support=16 2 3 61 n=52 tuples=4365690 Ps=271 pairs=62525 lines=1423256 peak=66 jobs=37866 cpu=5.13575
+progress 16 10000 of 37866 cpu=5.15975
+progress 16 20000 of 37866 cpu=5.17175
+progress 16 30000 of 37866 cpu=5.18978
+batch 16 37866 of 37866 sift=501147 nodes=4108095 cpu=5.19379
+support=17 2 3 67 n=51 tuples=4124908 Ps=263 pairs=55233 lines=1238900 peak=67 jobs=35122 cpu=5.20179
+progress 17 10000 of 35122 cpu=5.21996
+progress 17 20000 of 35122 cpu=5.23194
+progress 17 30000 of 35122 cpu=5.24615
+batch 17 35122 of 35122 sift=507135 nodes=4108670 cpu=5.24615
+support=18 2 3 71 n=51 tuples=3986735 Ps=252 pairs=51297 lines=1138537 peak=65 jobs=33652 cpu=5.25815
+progress 18 10000 of 33652 cpu=5.28216
+progress 18 20000 of 33652 cpu=5.29415
+progress 18 30000 of 33652 cpu=5.30615
+batch 18 33652 of 33652 sift=512329 nodes=4109059 cpu=5.30615
+support=19 2 3 73 n=51 tuples=3922510 Ps=244 pairs=49585 lines=1091745 peak=64 jobs=33026 cpu=5.31701
+progress 19 10000 of 33026 cpu=5.33909
+progress 19 20000 of 33026 cpu=5.35109
+progress 19 30000 of 33026 cpu=5.3636
+batch 19 33026 of 33026 sift=517256 nodes=4109413 cpu=5.3636
+support=20 2 3 79 n=50 tuples=3746980 Ps=240 pairs=44513 lines=964013 peak=58 jobs=30899 cpu=5.37529
+progress 20 10000 of 30899 cpu=5.3953
+progress 20 20000 of 30899 cpu=5.40729
+progress 20 30000 of 30899 cpu=5.41712
+batch 20 30899 of 30899 sift=521151 nodes=4109632 cpu=5.41712
+support=21 2 3 83 n=50 tuples=3641929 Ps=225 pairs=41438 lines=884318 peak=59 jobs=29732 cpu=5.42512
+progress 21 10000 of 29732 cpu=5.44513
+progress 21 20000 of 29732 cpu=5.45714
+batch 21 29732 of 29732 sift=524530 nodes=4109796 cpu=5.46513
+support=22 2 3 89 n=50 tuples=3497941 Ps=211 pairs=37390 lines=785290 peak=55 jobs=27721 cpu=5.47314
+progress 22 10000 of 27721 cpu=5.49132
+progress 22 20000 of 27721 cpu=5.50317
+batch 22 27721 of 27721 sift=527019 nodes=4109882 cpu=5.50717
+support=23 2 3 97 n=50 tuples=3332603 Ps=198 pairs=32985 lines=676885 peak=55 jobs=25525 cpu=5.51517
+progress 23 10000 of 25525 cpu=5.54304
+progress 23 20000 of 25525 cpu=5.55134
+batch 23 25525 of 25525 sift=528512 nodes=4109924 cpu=5.55533
+support=24 2 3 101 n=49 tuples=3260255 Ps=180 pairs=31115 lines=630197 peak=51 jobs=21980 cpu=5.56291
+progress 24 10000 of 21980 cpu=5.58443
+progress 24 20000 of 21980 cpu=5.58842
+batch 24 21980 of 21980 sift=529565 nodes=4109946 cpu=5.58842
+support=25 2 3 103 n=49 tuples=3225787 Ps=171 pairs=30272 lines=607848 peak=50 jobs=21579 cpu=5.60042
+progress 25 10000 of 21579 cpu=5.61812
+progress 25 20000 of 21579 cpu=5.62213
+batch 25 21579 of 21579 sift=530406 nodes=4109953 cpu=5.62213
+support=26 2 3 107 n=49 tuples=3160217 Ps=175 pairs=28683 lines=570210 peak=49 jobs=20537 cpu=5.63013
+progress 26 10000 of 20537 cpu=5.64837
+progress 26 20000 of 20537 cpu=5.65237
+batch 26 20537 of 20537 sift=530925 nodes=4109958 cpu=5.65237
+support=27 2 3 109 n=49 tuples=3129268 Ps=173 pairs=27848 lines=549741 peak=51 jobs=20100 cpu=5.66037
+progress 27 10000 of 20100 cpu=5.67237
+progress 27 20000 of 20100 cpu=5.67637
+batch 27 20100 of 20100 sift=531303 nodes=4109962 cpu=5.67637
+support=28 2 3 113 n=49 tuples=3070812 Ps=158 pairs=26330 lines=514074 peak=46 jobs=19285 cpu=5.68437
+progress 28 10000 of 19285 cpu=5.70257
+batch 28 19285 of 19285 sift=531508 nodes=4109962 cpu=5.70657
+support=29 2 3 127 n=49 tuples=2897757 Ps=146 pairs=21817 lines=415202 peak=45 jobs=16181 cpu=5.71683
+progress 29 10000 of 16181 cpu=5.73101
+batch 29 16181 of 16181 sift=531509 nodes=4109962 cpu=5.73501
+support=30 2 3 131 n=49 tuples=2856252 Ps=136 pairs=20829 lines=392735 peak=47 jobs=15554 cpu=5.74301
+progress 30 10000 of 15554 cpu=5.75501
+batch 30 15554 of 15554 sift=531509 nodes=4109962 cpu=5.75501
+support=31 2 3 137 n=48 tuples=2799954 Ps=127 pairs=19498 lines=362572 peak=40 jobs=14025 cpu=5.75901
+progress 31 10000 of 14025 cpu=5.7726
+batch 31 14025 of 14025 sift=531509 nodes=4109962 cpu=5.7726
+support=32 2 3 139 n=48 tuples=2782155 Ps=125 pairs=18999 lines=352256 peak=44 jobs=13514 cpu=5.77658
+progress 32 10000 of 13514 cpu=5.79259
+batch 32 13514 of 13514 sift=531509 nodes=4109962 cpu=5.79259
+support=33 2 3 149 n=47 tuples=2700840 Ps=120 pairs=16779 lines=306125 peak=37 jobs=0 cpu=5.80059
+support=34 2 3 151 n=47 tuples=2685892 Ps=119 pairs=16455 lines=299837 peak=41 jobs=0 cpu=5.80859
+support=35 2 3 157 n=47 tuples=2642549 Ps=113 pairs=15185 lines=273023 peak=36 jobs=0 cpu=5.8113
+support=36 2 3 163 n=47 tuples=2601477 Ps=111 pairs=14027 lines=251539 peak=40 jobs=0 cpu=5.81927
+support=37 2 3 167 n=47 tuples=2575498 Ps=102 pairs=13336 lines=237308 peak=37 jobs=0 cpu=5.82327
+support=38 2 3 173 n=47 tuples=2538872 Ps=107 pairs=12364 lines=218673 peak=35 jobs=0 cpu=5.82727
+support=39 2 3 179 n=47 tuples=2504383 Ps=110 pairs=11422 lines=202070 peak=38 jobs=0 cpu=5.83125
+support=40 2 3 181 n=47 tuples=2493177 Ps=100 pairs=11083 lines=194519 peak=35 jobs=0 cpu=5.83526
+support=41 2 3 191 n=47 tuples=2441363 Ps=101 pairs=9874 lines=171505 peak=34 jobs=0 cpu=5.84326
+support=42 2 3 193 n=47 tuples=2431780 Ps=96 pairs=9648 lines=167146 peak=35 jobs=0 cpu=5.84726
+support=43 2 3 197 n=47 tuples=2413216 Ps=99 pairs=9070 lines=156420 peak=39 jobs=0 cpu=5.85127
+support=44 2 5 7 n=58 tuples=8451098 Ps=881 pairs=183312 lines=5850080 peak=160 jobs=134455 cpu=5.87941
+progress 44 10000 of 134455 cpu=5.94961
+progress 44 20000 of 134455 cpu=5.95761
+progress 44 30000 of 134455 cpu=5.97471
+progress 44 40000 of 134455 cpu=5.98271
+progress 44 50000 of 134455 cpu=5.99448
+progress 44 60000 of 134455 cpu=6.01668
+progress 44 70000 of 134455 cpu=6.03265
+progress 44 80000 of 134455 cpu=6.04465
+progress 44 90000 of 134455 cpu=6.06873
+progress 44 100000 of 134455 cpu=6.08874
+progress 44 110000 of 134455 cpu=6.09495
+progress 44 120000 of 134455 cpu=6.11097
+progress 44 130000 of 134455 cpu=6.11497
+batch 44 134455 of 134455 sift=556966 nodes=4269020 cpu=6.11497
+support=45 2 5 11 n=50 tuples=3640857 Ps=522 pairs=73847 lines=1787637 peak=93 jobs=38047 cpu=6.12699
+progress 45 10000 of 38047 cpu=6.15081
+progress 45 20000 of 38047 cpu=6.15881
+progress 45 30000 of 38047 cpu=6.17081
+batch 45 38047 of 38047 sift=561186 nodes=4271395 cpu=6.17302
+support=46 2 5 13 n=48 tuples=2853912 Ps=434 pairs=53083 lines=1192966 peak=79 jobs=21271 cpu=6.17703
+progress 46 10000 of 21271 cpu=6.20103
+progress 46 20000 of 21271 cpu=6.20503
+batch 46 21271 of 21271 sift=563378 nodes=4271854 cpu=6.20503
+support=47 2 5 17 n=46 tuples=1999469 Ps=313 pairs=31448 lines=640625 peak=64 jobs=10906 cpu=6.21303
+progress 47 10000 of 10906 cpu=6.225
+batch 47 10906 of 10906 sift=563776 nodes=4271896 cpu=6.225
+support=48 2 5 19 n=44 tuples=1749519 Ps=282 pairs=25149 lines=489950 peak=54 jobs=4547 cpu=6.22901
+batch 48 4547 of 4547 sift=563979 nodes=4271907 cpu=6.23711
+support=49 2 5 23 n=44 tuples=1393256 Ps=216 pairs=16444 lines=304029 peak=44 jobs=2294 cpu=6.24111
+batch 49 2294 of 2294 sift=564004 nodes=4271907 cpu=6.2491
+support=50 2 7 11 n=44 tuples=1550067 Ps=290 pairs=19539 lines=370559 peak=53 jobs=3276 cpu=6.25128
+batch 50 3276 of 3276 sift=564080 nodes=4271912 cpu=6.25927
+support=51 2 7 13 n=42 tuples=1216117 Ps=220 pairs=11747 lines=210207 peak=43 jobs=627 cpu=6.26327
+batch 51 627 of 627 sift=564083 nodes=4271912 cpu=6.26327
+triples=51 Ps=15016 tuples=228884953 pairs=3381219 lines=100298117 peak=219 p1=2447617 l1=82361209 p2=564603 l2=32558272 p3=564083 l3=32543833 calls=6931380 nodes=4271912 leaves=0 cpu=6.36137

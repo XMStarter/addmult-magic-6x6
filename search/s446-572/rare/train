@@ -1,0 +1,5 @@
+Setup CPU 3.06035
+BENCHMARK ONLY, partial sample with 7 bits
+enumeration CPU 3.98167
+windows=1735 blocks=886 blocked=273 twisted=1183 overlap=279 overfail=1 pruned=414 depth 162192 562355 1368931 244719 278 0 0 0 0 0
+TRAINING=478 goals=4089 tuples=100065569 hit=371907 groups14=3660 max=1194 calls=236130 nodes=2338475 pairs=235236 branch=162192 leaves=0 cpu=4.61728

@@ -1,0 +1,101 @@
+support=1 2 3 5 n=90 tuples=115606203 Ps=2502 pairs=1113377 lines=109789800 peak=746 jobs=1070525 cpu=0.178387
+batch 1 236878 of 1070525 sift=110878 nodes=0 cpu=0.891144
+batch 1 386691 of 1070525 sift=193943 nodes=0 cpu=1.64228
+batch 1 521183 of 1070525 sift=271294 nodes=0 cpu=2.35564
+batch 1 643019 of 1070525 sift=344769 nodes=0 cpu=3.09248
+batch 1 760846 of 1070525 sift=415971 nodes=0 cpu=3.76185
+batch 1 890758 of 1070525 sift=493903 nodes=0 cpu=4.4849
+batch 1 1070525 of 1070525 sift=557016 nodes=0 cpu=5.06813
+support=2 2 3 7 n=80 tuples=52030291 Ps=1794 pairs=721217 lines=46812172 peak=410 jobs=681737 cpu=5.16659
+batch 2 278747 of 681737 sift=676059 nodes=0 cpu=5.79782
+batch 2 452517 of 681737 sift=776618 nodes=0 cpu=6.26879
+batch 2 681737 of 681737 sift=860318 nodes=0 cpu=6.68856
+support=3 2 3 11 n=69 tuples=23007570 Ps=1159 pairs=420748 lines=18500284 peak=219 jobs=378559 cpu=6.73211
+batch 3 330682 of 378559 sift=989658 nodes=0 cpu=7.10849
+batch 3 378559 of 378559 sift=993772 nodes=0 cpu=7.26119
+support=4 2 3 13 n=66 tuples=18160257 Ps=993 pairs=349530 lines=13858705 peak=195 jobs=301509 cpu=7.31507
+batch 4 301509 of 301509 sift=1095142 nodes=0 cpu=7.70757
+support=5 2 3 17 n=63 tuples=12787892 Ps=802 pairs=256759 lines=8810652 peak=148 jobs=226612 cpu=7.74255
+batch 5 226612 of 226612 sift=1161422 nodes=0 cpu=7.96758
+support=6 2 3 19 n=61 tuples=11229848 Ps=707 pairs=225998 lines=7376608 peak=139 jobs=185223 cpu=7.99398
+batch 6 185223 of 185223 sift=1215644 nodes=0 cpu=8.18257
+support=7 2 3 23 n=59 tuples=9175789 Ps=623 pairs=181656 lines=5522011 peak=113 jobs=152583 cpu=8.20408
+batch 7 152583 of 152583 sift=1252796 nodes=0 cpu=8.34438
+support=8 2 3 29 n=57 tuples=7356140 Ps=504 pairs=140677 lines=3909235 peak=99 jobs=108119 cpu=8.36648
+batch 8 108119 of 108119 sift=1273434 nodes=0 cpu=8.46453
+support=9 2 3 31 n=57 tuples=6925385 Ps=468 pairs=129680 lines=3530290 peak=93 jobs=102622 cpu=8.47752
+batch 9 102622 of 102622 sift=1291024 nodes=0 cpu=8.54836
+support=10 2 3 37 n=55 tuples=6058134 Ps=420 pairs=108024 lines=2802020 peak=86 jobs=83712 cpu=8.55702
+batch 10 83712 of 83712 sift=1304154 nodes=0 cpu=8.61445
+support=11 2 3 41 n=54 tuples=5644023 Ps=392 pairs=97329 lines=2456016 peak=84 jobs=76821 cpu=8.62305
+batch 11 76821 of 76821 sift=1316096 nodes=0 cpu=8.67426
+support=12 2 3 43 n=54 tuples=5466654 Ps=372 pairs=92574 lines=2306838 peak=84 jobs=73670 cpu=8.68284
+batch 12 73670 of 73670 sift=1327621 nodes=0 cpu=8.73755
+support=13 2 3 47 n=53 tuples=5157835 Ps=342 pairs=84604 lines=2058764 peak=78 jobs=46176 cpu=8.74901
+batch 13 46176 of 46176 sift=1338011 nodes=0 cpu=8.82463
+support=14 2 3 53 n=52 tuples=4773043 Ps=320 pairs=74203 lines=1747111 peak=70 jobs=41536 cpu=8.84782
+batch 14 41536 of 41536 sift=1346769 nodes=0 cpu=8.88003
+support=15 2 3 59 n=52 tuples=4457288 Ps=283 pairs=65268 lines=1497586 peak=68 jobs=38754 cpu=8.88645
+batch 15 38754 of 38754 sift=1354202 nodes=0 cpu=8.91413
+support=16 2 3 61 n=52 tuples=4365690 Ps=271 pairs=62525 lines=1423256 peak=66 jobs=37866 cpu=8.92025
+batch 16 37866 of 37866 sift=1361465 nodes=0 cpu=8.94838
+support=17 2 3 67 n=51 tuples=4124908 Ps=263 pairs=55233 lines=1238900 peak=67 jobs=35122 cpu=8.95454
+batch 17 35122 of 35122 sift=1367453 nodes=0 cpu=8.9831
+support=18 2 3 71 n=51 tuples=3986735 Ps=252 pairs=51297 lines=1138537 peak=65 jobs=33652 cpu=8.98977
+batch 18 33652 of 33652 sift=1372647 nodes=0 cpu=9.01375
+support=19 2 3 73 n=51 tuples=3922510 Ps=244 pairs=49585 lines=1091745 peak=64 jobs=33026 cpu=9.02338
+batch 19 33026 of 33026 sift=1377574 nodes=0 cpu=9.05879
+support=20 2 3 79 n=50 tuples=3746980 Ps=240 pairs=44513 lines=964013 peak=58 jobs=30899 cpu=9.06766
+batch 20 30899 of 30899 sift=1381469 nodes=0 cpu=9.09591
+support=21 2 3 83 n=50 tuples=3641929 Ps=225 pairs=41438 lines=884318 peak=59 jobs=29732 cpu=9.10406
+batch 21 29732 of 29732 sift=1384848 nodes=0 cpu=9.12684
+support=22 2 3 89 n=50 tuples=3497941 Ps=211 pairs=37390 lines=785290 peak=55 jobs=27721 cpu=9.13213
+batch 22 27721 of 27721 sift=1387337 nodes=0 cpu=9.15261
+support=23 2 3 97 n=50 tuples=3332603 Ps=198 pairs=32985 lines=676885 peak=55 jobs=25525 cpu=9.15777
+batch 23 25525 of 25525 sift=1388830 nodes=0 cpu=9.17608
+support=24 2 3 101 n=49 tuples=3260255 Ps=180 pairs=31115 lines=630197 peak=51 jobs=21980 cpu=9.18095
+batch 24 21980 of 21980 sift=1389883 nodes=0 cpu=9.19739
+support=25 2 3 103 n=49 tuples=3225787 Ps=171 pairs=30272 lines=607848 peak=50 jobs=21579 cpu=9.20232
+batch 25 21579 of 21579 sift=1390724 nodes=0 cpu=9.22529
+support=26 2 3 107 n=49 tuples=3160217 Ps=175 pairs=28683 lines=570210 peak=49 jobs=20537 cpu=9.23269
+batch 26 20537 of 20537 sift=1391243 nodes=0 cpu=9.25244
+support=27 2 3 109 n=49 tuples=3129268 Ps=173 pairs=27848 lines=549741 peak=51 jobs=20100 cpu=9.25958
+batch 27 20100 of 20100 sift=1391621 nodes=0 cpu=9.27881
+support=28 2 3 113 n=49 tuples=3070812 Ps=158 pairs=26330 lines=514074 peak=46 jobs=19285 cpu=9.28604
+batch 28 19285 of 19285 sift=1391826 nodes=0 cpu=9.30523
+support=29 2 3 127 n=49 tuples=2897757 Ps=146 pairs=21817 lines=415202 peak=45 jobs=16181 cpu=9.31222
+batch 29 16181 of 16181 sift=1391827 nodes=0 cpu=9.32875
+support=30 2 3 131 n=49 tuples=2856252 Ps=136 pairs=20829 lines=392735 peak=47 jobs=15554 cpu=9.33362
+batch 30 15554 of 15554 sift=1391827 nodes=0 cpu=9.34704
+support=31 2 3 137 n=48 tuples=2799954 Ps=127 pairs=19498 lines=362572 peak=40 jobs=14025 cpu=9.3514
+batch 31 14025 of 14025 sift=1391827 nodes=0 cpu=9.3639
+support=32 2 3 139 n=48 tuples=2782155 Ps=125 pairs=18999 lines=352256 peak=44 jobs=13514 cpu=9.3682
+batch 32 13514 of 13514 sift=1391827 nodes=0 cpu=9.38004
+support=33 2 3 149 n=47 tuples=2700840 Ps=120 pairs=16779 lines=306125 peak=37 jobs=0 cpu=9.38411
+support=34 2 3 151 n=47 tuples=2685892 Ps=119 pairs=16455 lines=299837 peak=41 jobs=0 cpu=9.38821
+support=35 2 3 157 n=47 tuples=2642549 Ps=113 pairs=15185 lines=273023 peak=36 jobs=0 cpu=9.3921
+support=36 2 3 163 n=47 tuples=2601477 Ps=111 pairs=14027 lines=251539 peak=40 jobs=0 cpu=9.39582
+support=37 2 3 167 n=47 tuples=2575498 Ps=102 pairs=13336 lines=237308 peak=37 jobs=0 cpu=9.39962
+support=38 2 3 173 n=47 tuples=2538872 Ps=107 pairs=12364 lines=218673 peak=35 jobs=0 cpu=9.4035
+support=39 2 3 179 n=47 tuples=2504383 Ps=110 pairs=11422 lines=202070 peak=38 jobs=0 cpu=9.40724
+support=40 2 3 181 n=47 tuples=2493177 Ps=100 pairs=11083 lines=194519 peak=35 jobs=0 cpu=9.41087
+support=41 2 3 191 n=47 tuples=2441363 Ps=101 pairs=9874 lines=171505 peak=34 jobs=0 cpu=9.41445
+support=42 2 3 193 n=47 tuples=2431780 Ps=96 pairs=9648 lines=167146 peak=35 jobs=0 cpu=9.41801
+support=43 2 3 197 n=47 tuples=2413216 Ps=99 pairs=9070 lines=156420 peak=39 jobs=0 cpu=9.42196
+support=44 2 5 7 n=58 tuples=8451098 Ps=881 pairs=183312 lines=5850080 peak=160 jobs=134455 cpu=9.44643
+batch 44 134455 of 134455 sift=1417284 nodes=0 cpu=9.56935
+support=45 2 5 11 n=50 tuples=3640857 Ps=522 pairs=73847 lines=1787637 peak=93 jobs=38047 cpu=9.57804
+batch 45 38047 of 38047 sift=1421504 nodes=0 cpu=9.61353
+support=46 2 5 13 n=48 tuples=2853912 Ps=434 pairs=53083 lines=1192966 peak=79 jobs=21271 cpu=9.61912
+batch 46 21271 of 21271 sift=1423696 nodes=0 cpu=9.64025
+support=47 2 5 17 n=46 tuples=1999469 Ps=313 pairs=31448 lines=640625 peak=64 jobs=10906 cpu=9.6442
+batch 47 10906 of 10906 sift=1424094 nodes=0 cpu=9.6569
+support=48 2 5 19 n=44 tuples=1749519 Ps=282 pairs=25149 lines=489950 peak=54 jobs=4547 cpu=9.66042
+batch 48 4547 of 4547 sift=1424297 nodes=0 cpu=9.67012
+support=49 2 5 23 n=44 tuples=1393256 Ps=216 pairs=16444 lines=304029 peak=44 jobs=2294 cpu=9.67469
+batch 49 2294 of 2294 sift=1424322 nodes=0 cpu=9.6813
+support=50 2 7 11 n=44 tuples=1550067 Ps=290 pairs=19539 lines=370559 peak=53 jobs=3276 cpu=9.68708
+batch 50 3276 of 3276 sift=1424398 nodes=0 cpu=9.69552
+support=51 2 7 13 n=42 tuples=1216117 Ps=220 pairs=11747 lines=210207 peak=43 jobs=627 cpu=9.69999
+batch 51 627 of 627 sift=1424401 nodes=0 cpu=9.70527
+triples=51 Ps=19312 tuples=396521447 pairs=5215813 lines=256900089 peak=746 p1=4199879 l1=236739805 p2=1425995 l2=153916687 p3=1424401 l3=153868491 calls=0 nodes=0 leaves=0 cpu=9.79345

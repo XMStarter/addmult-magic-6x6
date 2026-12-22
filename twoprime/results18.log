@@ -1,0 +1,14 @@
+2 3 tuples 25866090 repeats 5359877 pairs 2260343 six 3298354 candidates 0 peak 217548 packed 7551258 filters 2350598 1548575 0 active 1253 potential 1068 anchors 31815 overflow 0 maxlines 100 CPU 14.5015
+2 5 tuples 30776656 repeats 6187378 pairs 2518243 six 3304954 candidates 0 peak 217548 packed 640394 filters 2351236 1548913 0 active 1253 potential 1068 anchors 31815 overflow 0 maxlines 100 CPU 15.3353
+2 7 tuples 32986185 repeats 6450732 pairs 2584001 six 3304963 candidates 0 peak 217548 packed 145447 filters 2351236 1548913 0 active 1253 potential 1068 anchors 31815 overflow 0 maxlines 100 CPU 15.5382
+2 11 tuples 33943087 repeats 6559925 pairs 2600891 six 3304963 candidates 0 peak 217548 packed 38341 filters 2351236 1548913 0 active 1253 potential 1068 anchors 31815 overflow 0 maxlines 100 CPU 15.6046
+2 13 tuples 34683878 repeats 6605113 pairs 2608921 six 3304963 candidates 0 peak 217548 packed 16282 filters 2351236 1548913 0 active 1253 potential 1068 anchors 31815 overflow 0 maxlines 100 CPU 15.6366
+2 17 tuples 35198569 repeats 6642864 pairs 2613647 six 3304963 candidates 0 peak 217548 packed 9627 filters 2351236 1548913 0 active 1253 potential 1068 anchors 31815 overflow 0 maxlines 100 CPU 15.6548
+2 19 tuples 35646775 repeats 6661653 pairs 2616613 six 3304963 candidates 0 peak 217548 packed 5883 filters 2351236 1548913 0 active 1253 potential 1068 anchors 31815 overflow 0 maxlines 100 CPU 15.6708
+2 23 tuples 35992744 repeats 6683917 pairs 2619039 six 3304963 candidates 0 peak 217548 packed 4992 filters 2351236 1548913 0 active 1253 potential 1068 anchors 31815 overflow 0 maxlines 100 CPU 15.6868
+2 29 tuples 36259844 repeats 6695064 pairs 2620335 six 3304963 candidates 0 peak 217548 packed 2570 filters 2351236 1548913 0 active 1253 potential 1068 anchors 31815 overflow 0 maxlines 100 CPU 15.6988
+2 31 tuples 36517710 repeats 6709165 pairs 2621444 six 3304963 candidates 0 peak 217548 packed 2200 filters 2351236 1548913 0 active 1253 potential 1068 anchors 31815 overflow 0 maxlines 100 CPU 15.7108
+2 37 tuples 36728722 repeats 6718667 pairs 2622179 six 3304963 candidates 0 peak 217548 packed 1455 filters 2351236 1548913 0 active 1253 potential 1068 anchors 31815 overflow 0 maxlines 100 CPU 15.7188
+3 5 tuples 37300888 repeats 6785281 pairs 2635025 six 3304963 candidates 0 peak 217548 packed 27724 filters 2351236 1548913 0 active 1253 potential 1068 anchors 31815 overflow 0 maxlines 100 CPU 15.7588
+3 7 tuples 37554682 repeats 6808635 pairs 2638102 six 3304963 candidates 0 peak 217548 packed 6259 filters 2351236 1548913 0 active 1253 potential 1068 anchors 31815 overflow 0 maxlines 100 CPU 15.773
+LimitS 0 N 18 pairs 13 orders 4614
