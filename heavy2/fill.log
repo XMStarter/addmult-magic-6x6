@@ -1,0 +1,3 @@
+simple 20928 Counter({(11, 0): 84, (11, 1): 29})
+raw Counter({(10, False): 414, (10, True): 260, (9, True): 154, (9, False): 138})
+schemes Counter({(10, False): 373, (10, True): 244, (9, True): 143, (9, False): 129, (11, 0): 84, (11, 1): 29})

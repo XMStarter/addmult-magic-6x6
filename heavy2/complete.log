@@ -1,0 +1,20 @@
+pair (0, 1) classes 3 sets 4
+pair (0, 5) classes 0 sets 0
+pair (0, 7) classes 1 sets 4
+pair (0, 8) classes 29 sets 58
+pair (0, 10) classes 4 sets 24
+pair (0, 11) classes 32 sets 59
+pair (0, 35) classes 0 sets 0
+pair (1, 2) classes 4 sets 14
+pair (1, 4) classes 2 sets 12
+pair (1, 6) classes 10 sets 72
+pair (1, 8) classes 50 sets 100
+pair (1, 11) classes 14 sets 78
+pair (1, 16) classes 31 sets 118
+pair (1, 34) classes 9 sets 124
+simple 20928 Counter({(11, 0): 84, (11, 1): 29})
+raw Counter({(10, False): 414, (10, True): 260, (9, True): 154, (9, False): 138})
+schemes Counter({(10, False): 373, (10, True): 244, (9, True): 143, (9, False): 129, (11, 0): 84, (11, 1): 29})
+9 272 1378 {1: 1273, 9: 103, 4: 2} OK
+10 617 42735 {1: 38096, 10: 4549, 4: 83, 57: 7} OK
+11 113 113292 {1: 98860, 11: 14127, 4: 245, 68: 50, 2: 10} OK
