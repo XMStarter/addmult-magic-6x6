@@ -4,6 +4,8 @@ Computations and proofs on enigma #6a of [multimagie.com](http://www.multimagie.
 
 **No such square was found, and impossibility in general is not proved.** The repository contains necessary conditions that any solution must satisfy, with the programs, logs and certificates needed to check them.
 
+The proofs and computations have not yet been reviewed independently. Reports of errors are welcome in the issue tracker of the repository.
+
 ## Results
 
 Throughout, x denotes the largest entry of the square, ω(P) the number of distinct prime divisors of P, and Ω(P) the number of prime factors of P counted with multiplicity.

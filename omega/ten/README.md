@@ -80,6 +80,8 @@ For the 9 763 560 9-sets of masks with a sufficient margin of exponents the poss
 |5|0|155 047|27 810|99|182 956|
 |6|0|139 125|49 207|305|188 637|
 
+The lines are not reduced completely by the symmetries of the board, so some schemes occur more than once. For example, the 632 lines with h=2 and m=3 are the schemes with exactly two cells of degree three; up to the 192 symmetries and the renaming of the single primes they form 617 classes, the same 617 schemes that are built independently in [heavy2](../../heavy2/README.md).
+
 ### Local condition for m=5
 
 In the row and in the column through a cell x of degree m at least m−1 separate primes are required outside x if the given line does not contain the number 1, and at least m−3 if it does. Indeed, the remaining five cells must have total degree 11−m. The number 1 is possible on one of the two lines only, so in all at least 2m−4 different prime divisors of P/x are required. There are at most 11−m of them. Hence m ≤ 5, and for m=5 all bounds are attained. The cell x lies off both diagonals, since an additional line would require at least two more separate primes different from the six already used. One of the lines contains 1,ab,cd,e,f outside x, and the other a,b,c,d,ef. Here a,b,c,d,e,f are six different primes. The equality of the sums requires

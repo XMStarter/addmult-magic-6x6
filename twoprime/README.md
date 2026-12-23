@@ -8,6 +8,8 @@ For a square of order 6 with 36 distinct positive integers, let S and P be the c
 
 All of this remains true after the 36 numbers are divided by their common GCD. Hence both numerical bounds also apply to a primitive square. The proof does not use the Ripatti sets. It does not exclude solutions outside the regions checked.
 
+A supplementary bound on the largest cell for P ≤ 10¹⁸, which is not used in the proof below, is given in [BOUND.md](BOUND.md) with the script `second.py`.
+
 ## Reproduction
 
 On Linux with g++, GMP, the header gmpxx.h and Python 3, run `sh run.sh`. The two calls of the program `anchor.cpp` are expected to give empty standard output. Cumulative counters are written to `results18.log` and `results50k.log` as the prime pairs are processed. The script `control.py` independently checks the numerical bounds, the lists of prime pairs, the numbers of product variants enumerated and the control counters from the logs. It does not duplicate the enumeration of 5-sets and intersections. The script `small.py` belongs to the separate proof at the end.
