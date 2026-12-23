@@ -19,6 +19,7 @@ All results below that mention x ≥ 240 become unconditional when combined with
 | **ω(P) ≥ 2, and if ω(P) = 2 then P > 10¹⁸ and S > 50 000.** No use of the bound on x. | [twoprime](twoprime/README.md) |
 | **If ω(P) = 3 then S > 1200.** No use of the bound on x. | [threeprime](threeprime/README.md) |
 | **Ω(P) ≥ 12 for every S.** No use of the bound on x. | [omega](omega/README.md), with [howell](howell/README.md), [heavier](heavier/README.md), [heavy2](heavy2/README.md) |
+| **Parts.** If a proper nonempty set of cells has equal sums on all rows and columns, it has 13 to 23 cells. Proved by hand; no use of the products or of the bound on x. | [parts](parts/README.md) |
 
 ### How the results depend on each other
 
@@ -60,6 +61,7 @@ By the logs, the search by sum took about 20 CPU core hours for 481–572, about
     howell/        theorem on pairwise products, used for Ω(P) = 10
     heavier/       Ω(P) ≥ 11 and the exclusion of a single cell with three or more prime factors
     heavy2/        exclusion of exactly two cells with three prime factors
+    parts/         lemma on sets of cells with equal line sums
     verify_all.sh  runner for the checks of the proof of Ω(P) ≥ 12
     LICENSE, LICENSE-CC-BY-4.0   licences for the programs and for the texts and data
 

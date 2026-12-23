@@ -1,0 +1,13 @@
+cells=1 examined=36 passed=0
+cells=2 examined=630 passed=0
+cells=3 examined=7140 passed=0
+cells=4 examined=58905 passed=0
+cells=5 examined=376992 passed=0
+cells=6 examined=1947792 passed=0
+cells=7 examined=8347680 passed=0
+cells=8 examined=30260340 passed=0
+cells=9 examined=94143280 passed=0
+cells=10 examined=254186856 passed=0
+cells=11 examined=600805296 passed=0
+cells=12 examined=1251677700 passed=0
+cells=13 examined=2310789600 passed=3600
