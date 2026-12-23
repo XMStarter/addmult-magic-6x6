@@ -61,6 +61,16 @@ By the logs, the search by sum took about 20 CPU core hours for 481–572, about
     heavier/       Ω(P) ≥ 11 and the exclusion of a single cell with three or more prime factors
     heavy2/        exclusion of exactly two cells with three prime factors
     verify_all.sh  runner for the checks of the proof of Ω(P) ≥ 12
+    LICENSE, LICENSE-CC-BY-4.0   licences for the programs and for the texts and data
+
+## Licence
+
+Copyright (c) 2026 XMStarter.
+
+* The programs and scripts (the C++, CUDA, Python and shell sources and the workflow file) are released under the MIT License, see [LICENSE](LICENSE).
+* The descriptions, logs, catalogues, certificates and all other data files are released under the Creative Commons Attribution 4.0 International licence (CC BY 4.0), see [LICENSE-CC-BY-4.0](LICENSE-CC-BY-4.0).
+
+The published results and squares of other authors that are cited in the descriptions remain the work of their authors.
 
 ## What is not here
 
