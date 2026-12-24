@@ -2,7 +2,7 @@
 
 **Lemma.** Let the 36 cells of a 6×6 square contain distinct positive real numbers, and let all rows and all columns have the same sum σ. Let F be a set of cells, neither empty nor the whole board, such that the numbers in the cells of F have the same sum σ′ on every row and on every column. Then **13 ≤ |F| ≤ 23**.
 
-Neither the products nor the diagonals are used, so the lemma applies to every solution of enigma 6a and, more generally, to every semi-magic square of order 6 with distinct positive entries. It restricts how a square can split into two parts with constant line sums. It does not exclude any pair (S,P) by itself, and no other result of this repository uses it.
+Neither the products nor the diagonals are used, so the lemma applies to every solution of enigma 6a and, more generally, to every semi-magic square of order 6 with distinct positive entries. It restricts how a square can split into two parts with constant line sums. It does not exclude any pair (S,P) by itself. It is used in [pair23](../pair23/README.md); the bounds for S, P and Ω(P) do not depend on it.
 
 ## Proof
 

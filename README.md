@@ -20,13 +20,16 @@ All results below that mention x ≥ 240 become unconditional when combined with
 | **If ω(P) = 3 then S > 1200.** No use of the bound on x. | [threeprime](threeprime/README.md) |
 | **Ω(P) ≥ 12 for every S.** No use of the bound on x. | [omega](omega/README.md), with [howell](howell/README.md), [heavier](heavier/README.md), [heavy2](heavy2/README.md) |
 | **Parts.** If a proper nonempty set of cells has equal sums on all rows and columns, it has 13 to 23 cells. Proved by hand; no use of the products or of the bound on x. | [parts](parts/README.md) |
+| **Order of the entries.** Take the cells that lie on exactly one of two given lines and arrange them by size: the line changes at least three times. A similar statement holds for every relation between the lines. No use of the bound on x. | [relations](relations/README.md) |
+| **Primes 2 and 3 only.** Up to a common factor there are finitely many solutions with all entries of the form 2^i·3^j, and the exponents in P = 2^a·3^b satisfy 2^a ≤ (6·3^b)^1020 and 3^b ≤ (6·2^a)^1020. The finiteness proof gives no bound on the solutions. The proofs rely on published theorems on S-unit equations, which were not reproved here. | [pair23](pair23/README.md) |
 
 ### Constructions, experiments and estimates
 
-These parts give no further necessary conditions on S and P. They record which ways to a solution were tried and why they fail.
+These parts give no further necessary conditions on S and P. They record which ways to a solution or to a proof of impossibility were tried and why they fail.
 
 | Finding | Status | Where |
 |---|---|---|
+| There is an exact real solution of all 28 equations with entries above 8.2, differences above 1 and S < 337.12. So inequalities alone cannot bound S from above or exclude a solution. For numbers 2^i·3^j congruences modulo a fixed number cannot give a contradiction either. | proved, with an exact certificate | [barriers](barriers/README.md) |
 | The constructions behind the known squares of orders 8 to 32 (Latin tables, the double mirror, composition of smaller squares) cannot give a 6×6 square, and a 6×6 square cannot be cut out of a 7×7 or 8×8 one. | proved; the structure of the known squares was determined by computer | [constructions](constructions/README.md) |
 | Around all 89 arrangements of the known near-solutions with 27 of the 28 conditions, one or two moves that keep the products equal (556 million pairs of moves) lead to no solution and to no new square with 13 correct lines. Annealing found none either. | complete within the stated moves and bounds | [localsearch](localsearch/README.md) |
 | The existence of a 7×7 square does not make a 6×6 square likely at small sums: the expected number for a single sum S = 1000 or 2000 is of the order of 10⁻⁴. | heuristic estimate, not a proof | [estimates](estimates/README.md) |
@@ -36,6 +39,7 @@ These parts give no further necessary conditions on S and P. They record which w
 * The searches for S ≤ 572 use nothing but the definition of the problem and x ≥ 240.
 * The product searches use the sum searches only to cover the sums below their starting sum (544, 547, 550 or 556).
 * For 573 ≤ S ≤ 850 the search by sum discards a pair (S,P) in advance unless P > 6·10⁹, ω(P) ≥ 4 and Ω(P) ≥ 12. Hence the bound S ≥ 851 depends on the product searches, on the two- and three-prime results, and on the proof of Ω(P) ≥ 12.
+* The lemma on parts, the order of the entries and the results for the primes 2 and 3 are not used in these bounds. The results for the primes 2 and 3 use the lemma on parts.
 
 ### The proof of Ω(P) ≥ 12
 
@@ -72,6 +76,9 @@ By the logs, the search by sum took about 20 CPU core hours for 481–572, about
     heavier/       Ω(P) ≥ 11 and the exclusion of a single cell with three or more prime factors
     heavy2/        exclusion of exactly two cells with three prime factors
     parts/         lemma on sets of cells with equal line sums
+    relations/     facts about the relations between the 14 lines
+    pair23/        solutions with the primes 2 and 3 only: finiteness and bounds on exponents
+    barriers/      what inequalities and congruences cannot prove
     constructions/ known squares of orders 7 to 32 and why their constructions fail for order 6
     localsearch/   neighbourhoods of the known near-solutions and annealing
     estimates/     heuristic expected number of squares (no proof)
