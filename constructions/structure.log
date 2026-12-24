@@ -1,0 +1,102 @@
+== 11TS: n=11  S=1034  P=2^16·3^8·5^4·7^3·11^2·13·17·19
+   lines with sum S: 24/24, with product P: 24/24; distinct entries 121/121; max=238
+   divisors of P up to max: 131; used 121 (92%)
+   table A x B of any size: no, complete search, nodes 845
+   symmetries (most frequent pair sum / pair product, out of 121): centre 6/4; left-right 6/4; top-bottom 6/4; transposition 4/4
+   primes with exponent 1, cells on a line c = s*r+t (mod n)? 13: not on a line; 17: not on a line; 19: not on a line
+== 12TS: n=12  S=1343  P=2^17·3^9·5^5·7^3·11^2·13·17·19·23
+   lines with sum S: 26/26, with product P: 26/26; distinct entries 144/144; max=276
+   divisors of P up to max: 159; used 144 (91%)
+   table A x B of any size: no, complete search, nodes 990
+   symmetries (most frequent pair sum / pair product, out of 144): centre 4/2; left-right 6/4; top-bottom 4/2; transposition 4/4
+   primes with exponent 1, cells on a line c = s*r+t (mod n)? 13: not on a line; 17: not on a line; 19: not on a line; 23: not on a line
+   row segments of length 2: equal sums no, equal products no
+   row segments of length 3: equal sums no, equal products no
+   row segments of length 4: equal sums no, equal products no
+   row segments of length 6: equal sums no, equal products no
+   quarters 6x6 that are add-mult magic squares themselves: 0 of 4
+== 13pmTS: n=13  S=1745  P=2^18·3^10·5^5·7^4·11^2·13^2·17·19·23
+   lines with sum S: 28/28, with product P: 28/28; distinct entries 169/169; max=350
+   divisors of P up to max: 186; used 169 (91%)
+   table A x B of any size: no, complete search, nodes 2563
+   symmetries (most frequent pair sum / pair product, out of 169): centre 6/4; left-right 6/4; top-bottom 4/4; transposition 4/2
+   primes with exponent 1, cells on a line c = s*r+t (mod n)? 17: not on a line; 19: not on a line; 23: not on a line
+== 13spTS: n=13  S=1734  P=2^18·3^10·5^5·7^4·11^2·13^2·17·19·23
+   lines with sum S: 28/28, with product P: 28/28; distinct entries 169/169; max=351
+   divisors of P up to max: 187; used 169 (90%)
+   table A x B of any size: no, complete search, nodes 2680
+   symmetries (most frequent pair sum / pair product, out of 169): centre 4/4; left-right 6/4; top-bottom 8/5; transposition 4/4
+   primes with exponent 1, cells on a line c = s*r+t (mod n)? 17: not on a line; 19: not on a line; 23: not on a line
+== 14TS+: n=14  S=2158  P=2^20·3^10·5^6·7^4·11^2·13^2·17·19·23·29
+   lines with sum S: 30/30, with product P: 30/30; distinct entries 196/196; max=406
+   divisors of P up to max: 220; used 196 (89%)
+   table A x B of any size: no, complete search, nodes 2577
+   symmetries (most frequent pair sum / pair product, out of 196): centre 6/4; left-right 4/4; top-bottom 4/4; transposition 4/2
+   primes with exponent 1, cells on a line c = s*r+t (mod n)? 17: not on a line; 19: not on a line; 23: not on a line; 29: not on a line
+   row segments of length 2: equal sums no, equal products no
+   row segments of length 7: equal sums no, equal products no
+   quarters 7x7 that are add-mult magic squares themselves: 0 of 4
+== 15TS: n=15  S=2734  P=2^22·3^12·5^6·7^4·11^2·13^2·17·19·23·29·31
+   lines with sum S: 32/32, with product P: 32/32; distinct entries 225/225; max=465
+   divisors of P up to max: 256; used 225 (88%)
+   table A x B of any size: no, complete search, nodes 1203
+   symmetries (most frequent pair sum / pair product, out of 225): centre 6/4; left-right 4/2; top-bottom 4/4; transposition 4/2
+   primes with exponent 1, cells on a line c = s*r+t (mod n)? 17: not on a line; 19: not on a line; 23: not on a line; 29: not on a line; 31: not on a line
+   row segments of length 3: equal sums no, equal products no
+   row segments of length 5: equal sums no, equal products no
+== 17TS: n=17  S=4101  P=2^24·3^13·5^7·7^5·11^3·13^2·17^2·19^2·23·29·31
+   lines with sum S: 36/36, with product P: 36/36; distinct entries 289/289; max=627
+   divisors of P up to max: 317; used 289 (91%)
+   table A x B of any size: no, complete search, nodes 13520
+   symmetries (most frequent pair sum / pair product, out of 289): centre 4/4; left-right 4/4; top-bottom 4/4; transposition 6/2
+   primes with exponent 1, cells on a line c = s*r+t (mod n)? 23: not on a line; 29: not on a line; 31: not on a line
+== 19TS: n=19  S=5591  P=2^26·3^14·5^8·7^5·11^3·13^3·17^2·19^2·23·29·31·37·41
+   lines with sum S: 40/40, with product P: 40/40; distinct entries 361/361; max=779
+   divisors of P up to max: 406; used 361 (89%)
+   table A x B of any size: no, complete search, nodes 12182
+   symmetries (most frequent pair sum / pair product, out of 361): centre 4/4; left-right 6/4; top-bottom 6/3; transposition 4/4
+   primes with exponent 1, cells on a line c = s*r+t (mod n)? 23: not on a line; 29: not on a line; 31: not on a line; 37: not on a line; 41: not on a line
+== 21TS: n=21  S=7393  P=2^28·3^14·5^8·7^5·11^4·13^3·17^2·19^2·23^2·29·31·37·41·43·47
+   lines with sum S: 44/44, with product P: 44/44; distinct entries 441/441; max=987
+   divisors of P up to max: 521; used 441 (85%)
+   table A x B of any size: no, complete search, nodes 18121
+   symmetries (most frequent pair sum / pair product, out of 441): centre 4/4; left-right 6/4; top-bottom 6/4; transposition 6/4
+   primes with exponent 1, cells on a line c = s*r+t (mod n)? 29: not on a line; 31: not on a line; 37: not on a line; 41: not on a line; 43: not on a line; 47: not on a line
+   row segments of length 3: equal sums no, equal products no
+   row segments of length 7: equal sums no, equal products no
+== 18sm: n=18  S=30030  P=2^24·3^16·5^6·7^4·11^4·13^4·17^2·19^2·23^2·29^2·31^2·37^2·41^2·43^2
+   lines with sum S: 38/38, with product P: 38/38; distinct entries 324/324; max=5848
+   divisors of P up to max: 1646; used 324 (20%)
+   table 2 x 162: no
+   table 3 x 108: no
+   table 4 x 81: no
+   table 6 x 54: no
+   table 9 x 36: YES
+     Q=[11, 19, 23, 29, 31, 37, 39, 41, 43]
+     A=[4, 5, 6, 9, 10, 11, 13, 14, 17, 18, 20, 24, 25, 32, 33, 34, 36, 42, 52, 54, 56, 64, 65, 75, 77, 84, 90, 91, 96, 99, 100, 108, 119, 126, 135, 136]
+   table 12 x 27: no
+   table 18 x 18: no
+   symmetries (most frequent pair sum / pair product, out of 324): centre 4/8; left-right 4/2; top-bottom 4/2; transposition 4/4
+   row segments of length 2: equal sums no, equal products no
+   row segments of length 3: equal sums no, equal products no
+   row segments of length 6: equal sums no, equal products no
+   row segments of length 9: equal sums yes, equal products yes
+   quarters 9x9 that are add-mult magic squares themselves: 4 of 4
+== 18p: n=18  S=33330  P=2^24·3^14·5^6·7^4·11^2·13^2·17^2·19^2·23^2·29^2·31^2·41^2·47^2·53^2·59^2
+   lines with sum S: 38/38, with product P: 38/38; distinct entries 324/324; max=8024
+   divisors of P up to max: 2059; used 324 (16%)
+   table 2 x 162: no
+   table 3 x 108: no
+   table 4 x 81: no
+   table 6 x 54: no
+   table 9 x 36: YES
+     Q=[1, 19, 23, 29, 31, 41, 47, 53, 59]
+     A=[4, 5, 6, 9, 10, 11, 13, 14, 17, 18, 20, 24, 25, 32, 33, 34, 36, 42, 52, 54, 56, 64, 65, 75, 77, 84, 90, 91, 96, 99, 100, 108, 119, 126, 135, 136]
+   table 12 x 27: no
+   table 18 x 18: no
+   symmetries (most frequent pair sum / pair product, out of 324): centre 2/8; left-right 4/2; top-bottom 4/2; transposition 4/4
+   row segments of length 2: equal sums no, equal products no
+   row segments of length 3: equal sums no, equal products no
+   row segments of length 6: equal sums no, equal products no
+   row segments of length 9: equal sums yes, equal products yes
+   quarters 9x9 that are add-mult magic squares themselves: 4 of 4

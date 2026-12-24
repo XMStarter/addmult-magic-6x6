@@ -1,0 +1,48 @@
+# The 42 sheets of http://www.multimagie.com/AddMult8_32.xls (324 608 bytes) as read on 24 December 2026 with sheets.js.
+# The squares themselves are not reproduced here; they belong to the authors named in the third column.
+# Columns: sheet | order | author and date as on the sheet | S | largest entry | status | structure | sub6
+# status: magic = all 2n+2 lines; semi = rows and columns only, dSxy dPxy = sum and product of the two diagonals (1 correct, 0 not)
+# structure: "latin table" = entries A x B, every a and every b once in every row and column; "mirror table" = the double mirror
+# sub6: the largest number of rows with equal sums and equal products on some six columns; a 6x6 subsquare needs 6
+8sm | 8 | Christian Boyer, November 2005 | 600 | 225 | magic | latin table, latin diagonals | 1
+8p | 8 | Christian Boyer, November 2005 | 760 | 333 | magic | latin table, latin diagonals | 1
+9sp | 9 | Christian Boyer, November 2005 | 784 | 310 | magic | latin table, latin diagonals | 1
+9m | 9 | Christian Boyer, November 2005 | 840 | 261 | magic | latin table, latin diagonals | 1
+10 | 10 | Christian Boyer, January 2009 | 25200 | 9520 | semi dS00 dP11 | mirror table cA=140 cB=72, halves: equal sums and products | 1
+10TS | 10 | Toshihiro Shirakawa, May 2010 | 37800 | 9963 | magic | mirror table cA=120 cB=126, halves: equal sums and products | 1
+11TS | 11 | Toshihiro Shirakawa, June 2010 | 1034 | 238 | magic | no table | 1
+12 | 12 | Christian Boyer, January 2009 | 8280 | 2562 | semi dS00 dP00 | latin table, diagonals latin A 2/2 B 0/2 | 3
+12TS | 12 | Toshihiro Shirakawa, April 2013 | 1343 | 276 | magic | no table | 1
+13pmTS | 13 | Toshihiro Shirakawa, May 2013 | 1745 | 350 | magic | no table | 1
+13spTS | 13 | Toshihiro Shirakawa, May 2013 | 1734 | 351 | magic | no table | 1
+14 | 14 | Christian Boyer, January 2009 | 58800 | 15096 | semi dS00 dP11 | mirror table cA=120 cB=140, halves: equal sums and products | 1
+14TS | 14 | Toshihiro Shirakawa, May 2010 | 58800 | 15096 | magic | mirror table cA=120 cB=140, halves: equal sums and products | 1
+14. | 14 | Christian Boyer, January 2009 | 61740 | 14976 | semi dS00 dP11 | mirror table cA=126 cB=140, halves: equal sums and products | 1
+14.TS | 14 | Toshihiro Shirakawa, April 2010 | 61740 | 14976 | magic | mirror table cA=126 cB=140, halves: equal sums and products | 1
+14TS+ | 14 | Toshihiro Shirakawa, May 2013 | 2158 | 406 | magic | no table | 1
+15 | 15 | Christian Boyer, January 2009 | 4176 | 885 | semi dS10 dP00 | latin table, diagonals latin A 0/2 B 0/2 | 2
+15. | 15 | Christian Boyer, January 2009 | 4272 | 885 | semi dS11 dP10 | latin table, diagonals latin A 0/2 B 0/2 | 2
+15TS | 15 | Toshihiro Shirakawa, April 2013 | 2734 | 465 | magic | no table | 1
+16 | 16 | Christian Boyer, January 2009 | 5338 | 992 | magic | latin table, latin diagonals | 1
+17TS | 17 | Toshihiro Shirakawa, April 2013 | 4101 | 627 | magic | no table | 1
+18sm | 18 | Christian Boyer, January 2009 | 30030 | 5848 | magic | no table 18×18; four 9×9 magic quarters, cells = table 9×36 | 2
+18p | 18 | Christian Boyer, January 2009 | 33330 | 8024 | magic | no table 18×18; four 9×9 magic quarters, cells = table 9×36 | 2
+19TS | 19 | Toshihiro Shirakawa, April 2013 | 5591 | 779 | magic | no table | 1
+20sp | 20 | Su Maoting, May 2006 | 9460 | 1944 | magic | latin table, latin diagonals | 1
+20m | 20 | Christian Boyer, January 2009 | 12342 | 1743 | magic | latin table, latin diagonals | 1
+21 | 21 | Christian Boyer, January 2009 | 12892 | 2037 | semi dS00 dP00 | latin table, diagonals latin A 1/2 B 1/2 | 1
+21. | 21 | Christian Boyer, January 2009 | 14388 | 1953 | semi dS00 dP00 | latin table, diagonals latin A 1/2 B 1/2 | 1
+21TS | 21 | Toshihiro Shirakawa, May 2013 | 7393 | 987 | magic | no table | 1
+22smTS | 22 | Toshihiro Shirakawa, May 2010 | 147840 | 23214 | magic | mirror table cA=160 cB=168, halves: equal sums and products | 1
+22pTS | 22 | Toshihiro Shirakawa, May 2010 | 178200 | 30090 | magic | mirror table cA=180 cB=180, halves: equal sums and products | 1
+24 | 24 | Yu Fuxi, Sun Rongguo, Zhang Guiming, 1997 | 55890 | 6402 | magic | latin table, diagonals latin A 0/2 B 2/2 | 2
+25s | 25 | Christian Boyer, January 2009 | 25025 | 4075 | magic | latin table, latin diagonals | 1
+25p | 25 | Christian Boyer, January 2009 | 26065 | 4150 | magic | latin table, latin diagonals | 1
+25m | 25 | Christian Boyer, January 2009 | 26520 | 3025 | magic | latin table, latin diagonals | 1
+26TS | 26 | Toshihiro Shirakawa, May 2010 | 859248 | 129297 | magic | mirror table cA=144 cB=918, halves: equal sums and products | 1
+27sp | 27 | Christian Boyer, February 2009 | 27888 | 4509 | magic | latin table, latin diagonals | 2
+27sm | 27 | Christian Boyer, February 2009 | 27888 | 3753 | magic | latin table, latin diagonals | 1
+28sp | 28 | Christian Boyer, February 2009 | 37200 | 5017 | magic | latin table, latin diagonals | 1
+28m | 28 | Christian Boyer, February 2009 | 39690 | 4321 | magic | latin table, latin diagonals | 1
+30 | 30 | Christian Boyer, February 2009 | 53968 | 7037 | semi dS00 dP00 | latin table, diagonals latin A 1/2 B 1/2 | 3
+32 | 32 | Christian Boyer, February 2009 | 60852 | 6400 | magic | latin table, latin diagonals | 1

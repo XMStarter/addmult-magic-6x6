@@ -1,0 +1,54 @@
+verify 16 lines: True distinct: True
+E_2 (line sum 10):
+   1 1 1 1 4 0 2
+   2 1 4 1 0 1 1
+   2 1 1 1 2 3 0
+   5 2 0 2 1 0 0
+   0 0 1 4 3 0 2
+   0 2 1 0 0 2 5
+   0 3 2 1 0 4 0
+E_3 (line sum 7):
+   2 1 0 2 1 0 1
+   0 0 0 3 3 0 1
+   0 0 0 0 2 2 3
+   1 1 4 0 0 0 1
+   1 2 1 0 1 2 0
+   2 2 0 0 0 3 0
+   1 1 2 2 0 0 1
+E_5 (line sum 3):
+   0 0 2 1 0 0 0
+   1 1 0 0 0 1 0
+   2 0 0 0 0 0 1
+   0 1 0 0 1 0 1
+   0 0 1 0 1 1 0
+   0 1 0 2 0 0 0
+   0 0 0 0 1 1 1
+E_7 (line sum 2):
+   1 0 0 0 0 0 1
+   0 1 0 0 1 0 0
+   0 0 0 2 0 0 0
+   0 0 0 0 0 2 0
+   0 1 0 0 0 0 1
+   0 0 1 0 1 0 0
+   1 0 1 0 0 0 0
+E_11 (line sum 1):
+   0 1 0 0 0 0 0
+   0 0 0 0 0 1 0
+   0 0 1 0 0 0 0
+   0 0 0 0 0 0 1
+   0 0 0 1 0 0 0
+   1 0 0 0 0 0 0
+   0 0 0 0 1 0 0
+
+Products/sums along affine lines c = s*r+b (mod 7):
+ slope 1 prod==P: [1, 0, 0, 0, 0, 0, 0] sum==S: [1, 0, 0, 0, 0, 0, 0] sums [465, 288, 340, 951, 484, 277, 450]
+ slope 2 prod==P: [0, 0, 0, 0, 0, 0, 0] sum==S: [0, 0, 0, 0, 0, 0, 0] sums [511, 340, 739, 557, 456, 279, 373]
+ slope 3 prod==P: [0, 0, 0, 0, 0, 0, 0] sum==S: [0, 0, 0, 0, 0, 0, 0] sums [676, 481, 215, 258, 493, 663, 469]
+ slope 4 prod==P: [0, 0, 0, 0, 0, 0, 0] sum==S: [0, 0, 0, 0, 0, 0, 0] sums [446, 693, 630, 280, 345, 190, 671]
+ slope 5 prod==P: [0, 0, 0, 0, 0, 0, 0] sum==S: [0, 0, 0, 0, 0, 0, 0] sums [681, 318, 296, 514, 584, 377, 485]
+ slope 6 prod==P: [0, 0, 0, 0, 0, 0, 1] sum==S: [0, 0, 0, 0, 0, 0, 1] sums [428, 667, 455, 395, 299, 546, 465]
+ prime 11 slope 1 exponent sums all equal 1
+ prime 11 slope 2 exponent sums all equal 1
+ prime 11 slope 3 exponent sums all equal 1
+ prime 11 slope 5 exponent sums all equal 1
+ prime 11 slope 6 exponent sums all equal 1

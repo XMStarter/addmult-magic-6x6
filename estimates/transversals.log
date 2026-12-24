@@ -1,0 +1,29 @@
+squares used 27732 rejected 0
+15 matchings                 candidates    415980  sum ok    358 (8.61e-04)  product ok     89 (2.14e-04)  both    0  expected if independent 0.08  ratio 0.00
+265 disjoint from diagonal   candidates   7348980  sum ok   6113 (8.32e-04)  product ok   1650 (2.25e-04)  both    2  expected if independent 1.37  ratio 1.46
+all 719 others               candidates  19939308  sum ok  16199 (8.12e-04)  product ok   4081 (2.05e-04)  both    7  expected if independent 3.32  ratio 2.11
+by S (derangement transversals):
+  S    0- 499 squares     9 sum ok     4 prod ok     0 both   0 expected-indep 0.00
+  S  500- 999 squares  2100 sum ok   787 prod ok   159 both   0 expected-indep 0.22
+  S 1000-1499 squares  7533 sum ok  1960 prod ok   473 both   1 expected-indep 0.46
+  S 1500-1999 squares 11118 sum ok  2215 prod ok   584 both   1 expected-indep 0.44
+  S 2000-2499 squares  5936 sum ok  1010 prod ok   374 both   0 expected-indep 0.24
+  S 2500-2999 squares   873 sum ok   121 prod ok    56 both   0 expected-indep 0.03
+  S 3000-3499 squares    87 sum ok     6 prod ok     3 both   0 expected-indep 0.00
+  S 3500-3999 squares    26 sum ok     4 prod ok     0 both   0 expected-indep 0.00
+  S 4000-4499 squares    25 sum ok     4 prod ok     1 both   0 expected-indep 0.00
+  S 4500-4999 squares    15 sum ok     2 prod ok     0 both   0 expected-indep 0.00
+  S 5000-5499 squares     1 sum ok     0 prod ok     0 both   0 expected-indep 0.00
+  S 5500-5999 squares     3 sum ok     0 prod ok     0 both   0 expected-indep 0.00
+  S 6000-6499 squares     1 sum ok     0 prod ok     0 both   0 expected-indep 0.00
+  S 8000-8499 squares     2 sum ok     0 prod ok     0 both   0 expected-indep 0.00
+  S 9000-9499 squares     2 sum ok     0 prod ok     0 both   0 expected-indep 0.00
+  S 11500-11999 squares     1 sum ok     0 prod ok     0 both   0 expected-indep 0.00
+transversals with both exact (S,P,fixed points shared with diagonal,is matching,perm,rank):
+   (2021, 980755776000000, 1, False, (4, 1, 5, 0, 2, 3), '1010')
+   (1527, 57537672192000, 2, False, (0, 2, 1, 5, 4, 3), '2518')
+   (1219, 29640619008000, 0, False, (1, 2, 4, 0, 5, 3), '6149')
+   (1523, 17575143505920, 0, False, (2, 0, 4, 5, 3, 1), '13011')
+   (1256, 25080523776000, 3, False, (0, 1, 3, 5, 4, 2), '14602')
+   (1510, 109727291520000, 1, False, (0, 5, 1, 4, 3, 2), '21868')
+   (1810, 29957630976000, 2, False, (3, 1, 2, 5, 0, 4), '26230')

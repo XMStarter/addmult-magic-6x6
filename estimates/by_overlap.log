@@ -1,0 +1,6 @@
+shared cells 0: candidates   7348980 sum ok   6113 (8.32e-04) product ok  1650 (2.25e-04) both 2 expected-indep 1.37
+shared cells 1: candidates   7321248 sum ok   5879 (8.03e-04) product ok  1391 (1.90e-04) both 2 expected-indep 1.12
+shared cells 2: candidates   3743820 sum ok   3005 (8.03e-04) product ok   758 (2.02e-04) both 2 expected-indep 0.61
+shared cells 3: candidates   1109280 sum ok    878 (7.92e-04) product ok   201 (1.81e-04) both 1 expected-indep 0.16
+shared cells 4: candidates    415980 sum ok    324 (7.79e-04) product ok    81 (1.95e-04) both 0 expected-indep 0.06
+stratified total: both 7, expected if independent 3.32, ratio 2.11

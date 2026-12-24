@@ -21,6 +21,16 @@ All results below that mention x ≥ 240 become unconditional when combined with
 | **Ω(P) ≥ 12 for every S.** No use of the bound on x. | [omega](omega/README.md), with [howell](howell/README.md), [heavier](heavier/README.md), [heavy2](heavy2/README.md) |
 | **Parts.** If a proper nonempty set of cells has equal sums on all rows and columns, it has 13 to 23 cells. Proved by hand; no use of the products or of the bound on x. | [parts](parts/README.md) |
 
+### Constructions, experiments and estimates
+
+These parts give no further necessary conditions on S and P. They record which ways to a solution were tried and why they fail.
+
+| Finding | Status | Where |
+|---|---|---|
+| The constructions behind the known squares of orders 8 to 32 (Latin tables, the double mirror, composition of smaller squares) cannot give a 6×6 square, and a 6×6 square cannot be cut out of a 7×7 or 8×8 one. | proved; the structure of the known squares was determined by computer | [constructions](constructions/README.md) |
+| Around all 89 arrangements of the known near-solutions with 27 of the 28 conditions, one or two moves that keep the products equal (556 million pairs of moves) lead to no solution and to no new square with 13 correct lines. Annealing found none either. | complete within the stated moves and bounds | [localsearch](localsearch/README.md) |
+| The existence of a 7×7 square does not make a 6×6 square likely at small sums: the expected number for a single sum S = 1000 or 2000 is of the order of 10⁻⁴. | heuristic estimate, not a proof | [estimates](estimates/README.md) |
+
 ### How the results depend on each other
 
 * The searches for S ≤ 572 use nothing but the definition of the problem and x ≥ 240.
@@ -62,6 +72,9 @@ By the logs, the search by sum took about 20 CPU core hours for 481–572, about
     heavier/       Ω(P) ≥ 11 and the exclusion of a single cell with three or more prime factors
     heavy2/        exclusion of exactly two cells with three prime factors
     parts/         lemma on sets of cells with equal line sums
+    constructions/ known squares of orders 7 to 32 and why their constructions fail for order 6
+    localsearch/   neighbourhoods of the known near-solutions and annealing
+    estimates/     heuristic expected number of squares (no proof)
     verify_all.sh  runner for the checks of the proof of Ω(P) ≥ 12
     LICENSE, LICENSE-CC-BY-4.0   licences for the programs and for the texts and data
 
@@ -76,4 +89,4 @@ The published results and squares of other authors that are cited in the descrip
 
 ## What is not here
 
-The working archive behind these results also contains unfinished branches and experiments: searches over catalogues of near-solutions, algebraic constructions, real and rational families, and stronger bounds on Ω(P) for small ω(P). They are not included. Third-party data are not redistributed either; where a control uses a published square or a public catalogue, the source is cited in the README of the folder.
+The working archive behind these results also contains unfinished branches and experiments: further algebraic constructions, real and rational families, an unfinished search over binary digits, estimates of the cost of further searches, and stronger bounds on Ω(P) for small ω(P). They are not included. Third-party data are not redistributed either; where a control uses a published square or a public catalogue, the source is cited in the README of the folder.
